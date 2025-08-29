@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>AIRLOCK DTD Valve Digital Catalogue</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- External JS dependencies -->
+  <script type="text/javascript" src="assets/js/jquery-2.0.3.min.js"></script>
+  <script type="text/javascript" src="assets/js/underscore-min.js"></script>
+  <script type="text/javascript" src="assets/js/backbone-min.js"></script>
+
+  <!-- Turn.js UI Kit -->
+  <script type="text/javascript" src="assets/js/turn.min.js"></script>
+
+  <!-- App dependencies -->
+  <script type="text/javascript" src="assets/js/app.js"></script>
+
+
+  <!-- External CSS dependencies -->
+  <link type="text/css" rel="stylesheet" href="assets/css/font-awesome.min.css">
+  </link>
+
+
+  <!-- App CSS dependencies -->
+  <link type="text/css" rel="stylesheet" href="./assets/css/main.css">
+  </link>
+
+  <!--  CSS dependencies -->
+  <link type="text/css" rel="stylesheet" href="./assets/css/lightbox.css">
+  </link>
+
+
+  <!------ Fontawesome link  ------->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Akaya+Telivigala&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tilt+Neon&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/cataloguemain.css">
+
+  <!-- Favicon icon -->
+  <link rel="icon" href="../assets/images/Airlock-Logo.gif" type="image/x-icon">
+
+  <!-- Fontawesome icon  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+
+  <style type="text/css">
+    .page-1 .s1 {
+      -webkit-transform: translateY(100px);
+      -webkit-transition: all 1.5s;
+      opacity: 0;
+    }
+
+    .page-1 .s2 {
+      -webkit-transform: translateY(100px);
+      -webkit-transition: all 1s;
+      -webkit-transition-delay: 0.5s;
+      opacity: 0;
+      font-family: 'Carrois Gothic SC', sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 40px;
+      text-align: center;
+      color: white;
+    }
+
+    .page-1.animation-on .s1 {
+      -webkit-transform: translateY(0px);
+      opacity: 1;
+    }
+
+    .page-1.animation-on .s2 {
+      -webkit-transform: translateY(0px);
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="preloader">
+    <img src="../assets/images/Airlock-Logo.gif" alt="Airlock Logo" title="Airlock Logo" width="30%" height="auto"
+      loading="eager">
+  </div>
+
+  <!-- ***************************************************** DC started *************************************************-->
+
+  <div class="catalog-app">
+    <div id="viewer">
+      <div id="flipbook" class="ui-flipbook">
+
+
+<div class="page">
+
+  <div class="max-w-5xl mx-auto relative">
+    <!-- ROOM DISPLAY -->
+    <div id="roomDisplay" class="relative w-full h-[40vh] flex items-center justify-center">
+      
+      <!-- Switch (Default) -->
+      <img id="switchImg" src="" alt="" 
+           class="absolute top-[20%] left-[20%] w-[90px]">
+
+      <!-- Sofa -->
+      <img src="../images/salzer page 9/green sofa.png" alt="sofa" class="w-full relative z-10">
+
+      <!-- Logo -->
+      <img src="../images/salzer page 9/Frame 4.png" alt="logo" class="absolute top-2 right-8 w-[100px] z-20">
+    </div>
+  </div>
+
+  <!-- CONTROL PANEL -->
+  <div class="max-w-4xl mx-auto mt-8">
+
+    <!-- Switch Options -->
+    <div class="flex flex-wrap justify-center gap-4">
+      <img src="../images/salzer page 9/black-switch-1.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-1.png">
+      <img src="../images/salzer page 9/wood-finish-switch-2.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-2.png">
+      <img src="../images/salzer page 9/red-switch-3.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-3.png">
+      <img src="../images/salzer page 9/yellow-switch-4.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-4.png">
+      <img src="../images/salzer page 9/gray-switch-5.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-5.png">
+      <img src="../images/salzer page 9/blue-switch-6.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-6.png">
+      <img src="../images/salzer page 9/black-switch-7.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-7.png">
+    </div>
+  </div>
+<style>
+    #roomDisplay {
+      transition: background-color 0.8s ease-in-out; /* Smooth fade */
+    }
+  </style>
+  <div>
+     <h3 class="text-lg  mb-3 mt-[20px] w-[90%] mx-auto  uppercase ">Choose Your wall background colours</h3>
+      <div id="colorCarousel" class="flex gap-3 justify-center mt-6">
+    <div onclick="changeWall('#384A4C',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#384A4C;"></div>
+    <div onclick="changeWall('#B4A389',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#B4A389;"></div>
+    <div onclick="changeWall('#A4652D',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#A4652D;"></div>
+    <div onclick="changeWall('#192539',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#192539;"></div>
+    <div onclick="changeWall('#511301',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#511301;"></div>
+    <div onclick="changeWall('#37352F',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#37352F;"></div>
+    <div onclick="changeWall('#4D4F56',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#4D4F56;"></div>
+    <div onclick="changeWall('#935C3F',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#935C3F;"></div>
+  </div>
+  </div>
+  
+<script>
+  function changeWall(color, el) {
+    const room = document.getElementById("roomDisplay");
+    room.style.backgroundColor = color;
+  }
+</script>
+
+</div>
+
+        <!-- ********************************************************* Page 1  ********************************************************* -->
+        <div class="page" id="mainpage">
+          <div class="home_container">
+
+            <div class="background">
+              <img src="../assets/images/homepage.webp" alt="Homepage" title="Homepage" width="100%" height="auto"
+                loading="eager">
+            </div>
+
+            <div class="logo">
+              <img src="../assets/images/Airlocklogowhite.gif" alt="Airlock Logo" title="Airlock Logo" width="100%"
+                height="auto" loading="eager">
+            </div>
+
+            <div class="content">
+              <p>Solution provider for <br>
+                Bulk Solids Handling</p>
+            </div>
+
+            <div class="centertext">
+              <img src="../assets/images/shade.png" alt="shade" title="shade" width="100%" height="auto" loading="eager"
+                class="shade">
+              <div class="centertext_text">
+                <h1>DRUM TYPE <br>
+                  DIVERTER </h1> <span>DTD</span>
+                <img src="../assets/images/EX.webp" alt="EX Certificate" title="EX Certificate" width="100%"
+                  height="auto" loading="eager" class="ex">
+                <img src="../assets/images/CE.webp" alt="CE Certificate" title="CE Certificate" width="100%"
+                  height="auto" loading="eager" class="ce">
+              </div>
+            </div>
+
+            <div class="para">
+              <img src="../assets/images/top_quotes.webp" alt="Quotes" title="Quotes" width="100%" height="auto"
+                loading="eager" id="top-quotes">
+              <p><span></span>Optimized Material Handling With Durable Diverter Valve Solutions.</p>
+              <img src="../assets/images/top_quotes.webp" alt="Quotes" title="Quotes" width="100%" height="auto"
+                loading="eager" id="bot-quotes">
+            </div>
+
+
+            <div class="pump">
+              <img src="../assets/images/DTD.webp" alt="BALL DIVERTER VALVE" title="BALL DIVERTER VALVE" width="100%"
+                height="auto" loading="eager">
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ********************************************************* Page 2 ********************************************************* -->
+
+        <div class="page">
+          <div class="container1">
+            <img src="./assets/img/page-1/Page 02.webp" class="img2" alt="Table of content" title="Table of content"
+              width="100%" height="auto" loading="eager">
+
+            <div class="tocsection">
+              <h2 class="toc">TABLE OF CONTENT</h2>
+              <div class="content-list">
+                <div class="item">
+                  <a id="turn1" onclick="playAudio('page-1audio');">Description</a>
+                  <span>-------------------------------------------------------</span>
+                  <a id="turn11" onclick="playAudio('page-1audio');" class="circle">02</a>
+                </div>
+
+                <div class="item">
+                  <a id="turn2" onclick="playAudio('page-2audio');">Features</a>
+                  <span>---------------------------------------------------------</span>
+                  <a id="turn21" onclick="playAudio('page-2audio');" class="circle">03</a>
+                </div>
+
+                <div class="item">
+                  <a id="turn3" onclick="playAudio('page-3audio');">Options</a>
+                  <span>--------------------------------------------------------</span>
+                  <a id="turn31" onclick="playAudio('page-3audio');" class="circle">03</a>
+                </div>
+
+                <div class="item">
+                  <a id="turn4" onclick="playAudio('page-4audio');">Applications</a>
+                  <span>-----------------------------------------------</span>
+                  <a id="turn41" onclick="playAudio('page-4audio');" class="circle">03</a>
+                </div>
+
+                <div class="item">
+                  <a id="turn5" onclick="playAudio('page-5audio');">Designs</a>
+                  <span>-------------------------------------------------</span>
+                  <a id="turn51" onclick="playAudio('page-5audio');" class="circle">03</a>
+                </div>
+
+                <div class="item">
+                  <a id="turn6" onclick="playAudio('page-6audio');">Dimension Details</a>
+                  <span>-------------------------------</span>
+                  <a id="turn61" onclick="playAudio('page-6audio');" class="circle">04</a>
+                </div>
+
+                <div class="item">
+                  <a id="turn7" onclick="playAudio('page-7audio');">Contact us</a>
+                  <span>---------------------------------</span>
+                  <a id="turn71" onclick="playAudio('page-7audio');" class="circle">08</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="image-container">
+              <img src="../assets/images/DTD.webp" alt="BDV" title="BDV" width="100%" height="auto" loading="eager"
+                class="pump1">
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ********************************************************* Page 3  ********************************************************* -->
+
+        <div class="page">
+          <img src="../assets/images/topimage.webp" alt="topimage" title="topimage" width="100%" height="auto"
+            loading="eager" class="background-2">
+          <div class="cont">
+            <div class="top"><img src="../assets/images/DTDmain.webp" alt="ProductBDV" title="ProductBDV"
+                width="100%" height="auto" loading="eager">
+              <h1>Drum Type <br> Diverter</h1>
+            </div>
+            <div class="bott">
+              <h1>DIVERTER VALVE</h1>
+
+              <div class="lines">
+                <span><img src="./assets/img/page-2/arrow.webp" alt="arrow" title="arrow" width="100%" height="auto"
+                    loading="eager"></span>
+                <div>
+                  <p>Airlock range of <strong>Drum Type Diverter's (DTD) </strong>
+                    are designed to Divert or Converge
+                    Dry Materials
+                    such as Powders, Pellets, Kibbles and Granules with Minimum Product Degradation in
+                    Pneumatic Conveying Applications.</p>
+                </div>
+              </div>
+
+              <div class="lines">
+                <span><img src="./assets/img/page-2/arrow.webp" alt="arrow" title="arrow" width="100%" height="auto"
+                    loading="eager"></span>
+                <div>
+                  <p> DTD Diverter's are used in Food, Dairy, Pharmaceutical, Chemical, Plastics, Pet Food and
+                    Other Bulk Solids Handling Industries.</p>
+                </div>
+              </div>
+
+              <div class="lines">
+                <span><img src="./assets/img/page-2/arrow.webp" alt="arrow" title="arrow" width="100%" height="auto"
+                    loading="eager"></span>
+                <div>
+                  <p> Diverter is supplied as a complete unit with Pneumatic Cylinder and associated Components
+                    like Solenoid Valve, Junction Box and Position Sensors.</p>
+                </div>
+              </div>
+
+
+            </div>
+          </div>
+
+          <div class="page-number">02</div>
+        </div>
+
+        <!-- ********************************************************* Page 4  ********************************************************* -->
+
+        <div class="page">
+
+          <img src="../assets/images/Abstract.webp" alt="Page 04 Background" title="Page 04 Background" class="background-3" loading="eager" width="100%" height="auto">
+
+          <div class="container">
+            <h2>Features</h2>
+            <div class="hold">
+              <div class="sub">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Dual Tunnel Cylinder Operated</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Food Grade (FDA) Silicone Seal</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>ATEX Approved</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Pressure Conveying up to 2 bar
+                    with Static Seals as Standard</p>
+                </div>
+              </div>
+              <div class="sub">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Product Contact Surface in SS 316</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Installed in any Orientation</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>No External Moving Parts</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Easy to Maintain</p>
+                </div>
+              </div>
+              <div class="sub1">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Housing, Drum & End Covers in
+                    Aluminium using High Quality Gravity
+                    Die Casting Process</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Specially drilled dowel holes on all flanges for perfect alignment to counter flanges in order to
+                    reduce degradation and angel hair.</p>
+                </div>
+              </div>
+            </div>
+            <h2 style="margin-top: 3%;">Options</h2>
+            <div class="hold1">
+              <div class="sub">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Thicker Stainless Steel Liner</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>High Temperature Modifications
+                  </p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Polyurethane Seals (only in Static
+                    Seal Version)
+                  </p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Schedule pipe sizes are available</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Hard Chrome Coated for Mildly abrasive products</p>
+                </div>
+              </div>
+              <div class="sub">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Dynamic (Inflatable) Silicone Seals</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>hardox liner for abrasive product</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>ATEX / IECEx Rated Electrical
+                    Components</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Low temperature configurations</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Versions with electrical drive available</p>
+                </div>
+              </div>
+            </div>
+
+            <h2>Application</h2>
+
+            <div class="hold2">
+              <div class="sub">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Suitable for Powder, Granules and Pellets</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>For Diverting and Converging of Product
+                    Flow in Pneumatic Conveying Applications</p>
+                </div>
+              </div>
+            </div>
+
+            <h2>Design</h2>
+
+            <div class="hold3">
+              <div class="sub">
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Sizes 50-200 up to 6 bar g with inflatable
+                    seals</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>DIN / ANSI / JIS Drilling Pattern</p>
+                </div>
+                <div class="lines-3"><span><img src="./assets/img/page-3/right-arrow.png" alt="Right Arrow" title="Right Arrow" loading="eager" width="100%" height="auto"></span>
+                  <p>Operating Temperature up <br> to 80 deg C (MAX)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <img src="../assets/images/DTD.webp" alt="Pump" title="Pump" class="pump2" loading="eager" width="100%" height="auto">
+
+
+        </div>
+
+        <!-- ********************************************************* Page 5 ********************************************************* -->
+
+        <div class="page">
+          <img src="../assets/images/Exploadedbgpage.webp" alt="Exploadedbgpage" title="Exploadedbgpage" width="100%"
+            height="auto" loading="eager" class="background-page5">
+          <div class="page5-container">
+            <div class="text-content">
+              <p>DIMENSION DETAILS </p>
+              <p> OF DTD VALVE</p>
+            </div>
+            <div class="image-5">
+              <img src="../assets/images/DTD.webp" alt="ExplodedBDV" title="ExplodedBDV" width="100%"
+                height="auto" loading="eager">
+            </div>
+
+
+            <div class="bot-container">
+              <img src="../assets/images/textbgimg.webp" alt="textbgimg" title="textbgimg" width="100%" height="auto"
+                loading="eager" class="back-img">
+              <div class="inside-cont">
+                <p class="ptag">DTD VALVE</p>
+                <div class="lines-5-1"><span><img src="./assets/img/page-2/arrow.webp" alt="arrow" title="arrow"
+                      width="100%" height="auto" loading="eager"></span>
+                  <p>Our Diverters are Designed to Divert or Converge 
+                    Abrasive Product in the form  of Powders
+                    in Pneumatic 
+                    Conveying.                    
+                  </p>
+                </div>
+                <div class="lines-5-1"><span><img src="./assets/img/page-2/arrow.webp" alt="arrow" title="arrow"
+                      width="100%" height="auto" loading="eager"></span>
+                  <p>Our Diverter's are used in Chemical, Plastics and Other 
+                    Process Industries.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <div class="page-number2">04</div>
+        </div>
+
+        <!-- ********************************************************* Page 6 ********************************************************* -->
+
+        <div class="page">
+          <img src="../assets/images/Page6.webp" alt="Ball Divitor Valve" title="Ball Divitor Valve" width="100%"
+            height="auto" loading="eager" class="background-6">
+        </div>
+
+        <!-- ********************************************************* Page 7 ********************************************************* -->
+
+        <div class="page">
+          <h2 class="diverterhead">DIVERTER VALVES</h2>
+          <div class="containercard">
+            <div class="glass-card">
+              <h2>DTD - DRUM TYPE DIVERTER</h2>
+              <img src="../assets/images/DTD.webp" alt="DTD - DRUM TYPE DIVERTER" title="DTD - DRUM TYPE DIVERTER"
+                loading="eager">
+            </div>
+
+            <div class="glass-card">
+              <h2>DTD X - DRUM TYPE DIVERTER</h2>
+              <img src="../assets/images/DTDX.webp" alt="DTD X - DRUM TYPE DIVERTER" title="DTD X - DRUM TYPE DIVERTER"
+                loading="eager">
+            </div>
+
+            <div class="glass-card">
+              <h2>SINGLE TUNNEL DRUM TYPE DIVERTER</h2>
+              <img src="../assets/images/SDTD.webp" alt="SINGLE TUNNEL DRUM TYPE DIVERTER"
+                title="SINGLE TUNNEL DRUM TYPE DIVERTER" loading="eager">
+            </div>
+
+            <div class="glass-card">
+              <h2>BDV - Ball Type Diverter</h2>
+              <img src="../assets/images/BDV.webp" alt="BDV - Ball Type Diverter" title="BDV - Ball Type Diverter"
+                loading="eager">
+            </div>
+
+            <div class="glass-card">
+              <h2>SV-A (SCALE VALVE - A)</h2>
+              <img src="../assets/images/SV-A.webp" alt="SV-A (SCALE VALVE - A)" title="SV-A (SCALE VALVE - A)"
+                loading="eager" class="sva">
+            </div>
+
+            <div class="glass-card">
+              <h2>BPV (BY-PASS VALVE)</h2>
+              <img src="../assets/images/BPV.webp" alt="BPV (BY-PASS VALVE)" title="BPV (BY-PASS VALVE)"
+                loading="eager">
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- ********************************************************* Page 8 ********************************************************* -->
+
+        <div class="page" id="page7">
+          <div class="container9">
+            <div class="header2">
+              <img src="../assets/images/Airlock-Logo.gif" alt="Airlock Logo" title="Airlock Logo" loading="eager"
+                width="100%" height="auto" class="logo2">
+              <h3>Solution Provider For Bulk Solids Handling</h3>
+            </div>
+            <div class="image-section2">
+              <img src="../assets/images/contactmap.gif" alt="Map" title="Map" loading="eager" width="100%"
+                height="auto">
+            </div>
+
+            <div class="content2">
+
+              <div class="right-image2">
+                <img src="../assets/images/qrcode.png" alt="QR Code" title="QR Code" loading="eager" width="100%"
+                  height="auto">
+              </div>
+
+              <div class="right2">
+                <h2>FACTORY</h2>
+                <p>1/15-8, Ponnandampalayam, Arasur - Annur Road,
+                  Thennampalayam,
+                  Coimbatore - 641 659,
+                  Tamil Nadu, India</p>
+                <div class="contact-info2">
+                  <i class="fa-solid fa-phone-volume"></i>
+                  <a href="tel:+914226678535"><span>+91 (422) 6678535</span></a>
+
+                  <i class="fa-solid fa-envelope"></i>
+                  <a href="mailto:sales@airlockintl.co.in"><span>sales@airlockintl.co.in</span></a>
+                </div>
+                <h2>SALES OFFICES</h2>
+                <p class="sales-offices2">Delhi / Chandigarh / Vadodara / Mumbai / Pune / Kolkata / Hyderabad /
+                  Bangalore / Coimbatore</p>
+                <div class="left2">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.1009290174575!2d77.13082547587115!3d11.105855353029222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8ff1c5b5831b9%3A0xb6caf266bf4f73d9!2sAIRLOCK%20INDIA%20PVT.%20LTD.!5e0!3m2!1sen!2sin!4v1739543316866!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  <div class="social-icons2">
+                    <a href="https://wa.me/" target="_blank">
+                      <img src="../assets/images/Whatsapp.png" alt="Whatsapp" title="Whatsapp" loading="eager"
+                        width="100%" height="auto">
+                    </a>
+                    <a href="https://www.instagram.com/airlockindia/?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D"
+                      target="_blank">
+                      <img src="../assets/images/Insta.png" alt="Instagram" title="Instagram" loading="eager"
+                        width="100%" height="auto">
+                    </a>
+                    <a href="https://www.facebook.com/yourusername" target="_blank">
+                      <img src="../assets/images/Facebook.png" alt="Facebook" title="Facebook" loading="eager"
+                        width="100%" height="auto">
+                    </a>
+                    <a href="https://www.youtube.com/@airlock1983" target="_blank">
+                      <img src="../assets/images/Youtube.png" alt="Youtube" title="Youtube" loading="eager"
+                        height="auto" style="margin-top: 17.5%;">
+                    </a>
+                    <a href="https://in.linkedin.com/company/airlock-india-pvt-ltd" target="_blank">
+                      <img src="../assets/images/Linkedin.png" alt="Linkedin" title="Linkedin" loading="eager"
+                        width="100%" height="auto">
+                    </a>
+                    <a href="https://airlockintl.co.in/" target="_blank">
+                      <img src="../assets/images/Web.png" alt="Web" title="Web" loading="eager" width="100%"
+                        height="auto">
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- ************************************ Audio files  ********************************************* -->
+
+
+
+        <a ignore="1" class="ui-arrow-control ui-arrow-next-page"></a>
+        <a ignore="1" class="ui-arrow-control ui-arrow-previous-page"></a>
+      </div>
+    </div>
+
+
+    <audio id="page-1audio">
+      <source src="../assets/voice/Description.mp3" type="audio/mp3">
+    </audio>
+    <audio id="page-2audio">
+      <source src="../assets/voice/Features.mp3" type="audio/mp3">
+    </audio>
+    <audio id="page-3audio">
+      <source src="../assets/voice/Options.mp3" type="audio/mp3">
+    </audio>
+    <audio id="page-4audio">
+      <source src="../assets/voice/Applications.mp3" type="audio/mp3">
+    </audio>
+    <audio id="page-5audio">
+      <source src="../assets/voice/Designs.mp3" type="audio/mp3">
+    </audio>
+    <audio id="page-6audio">
+      <source src="../assets/voice/Dimensiondetails.mp3" type="audio/mp3">
+    </audio>
+    <audio id="page-7audio">
+      <source src="../assets/voice/contactus.mp3" type="audio/mp3">
+    </audio>
+    <!-- <audio id="page-8audio">
+      <source src="../assets/voice/contactus.mp3" type="audio/mp3">
+    </audio> -->
+
+    <audio id="flipaudio" src="../assets/voice/pageflip.mp3"></audio>
+
+    <!-- controls -->
+    <div id="controls">
+      <div class="all">
+
+        <div class="ui-options" id="options">
+          <a class="ui-icon show-hint" title="Full Screen" id="ui-icon-full-screen">
+            <i class="fa fa-expand"></i>
+          </a>
+          <a class="ui-icon show-hint" id="ui-icon-toggle">
+            <i class="fa fa-ellipsis-h"></i>
+          </a>
+        </div>
+
+        <!-- zoom slider -->
+        <div id="zoom-slider-view" class="zoom-slider">
+          <div class="bg">
+            <div class="ui-slider" id="zoom-slider">
+              <div class="bar">
+                <div class="progress-width">
+                  <div class="progress">
+                    <div class="handler"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- / zoom slider -->
+      </div>
+
+      <div id="ui-icon-expand-options">
+        <a class="ui-icon show-hint">
+          <i class="fa fa-ellipsis-h"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- / controls -->
+
+    <!-- miniatures -->
+    <div id="miniatures" class="ui-miniatures-slider">
+    </div>
+    <!-- / miniatures -->
+  </div>
+
+  <script type="text/javascript">
+    // Change these settings
+
+    FlipbookSettings = {
+      options: {
+        width: 1100,
+        height: 690,
+        autoCenter: true,
+        pages: 8,
+        when: {
+          turning: function (e, page, view) {
+            var audio = document.getElementById("flipaudio");
+            audio.play();
+          }
+        },
+      },
+    };
+
+    $(window).load(function (event) {
+      $("#flipbook .page-1").addClass('animation-on');
+    });
+  </script>
+  <script>
+    addEventListener("click", function () {
+
+      $('#turn1').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 3);
+      });
+
+      $('#turn2').on("click", function (e) {
+
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      });
+      $('#turn3').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      })
+      $('#turn4').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      });
+
+      $('#turn5').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      });
+
+      $('#turn6').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 5);
+
+      });
+
+      $('#turn7').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 8);
+
+      });
+
+      // $('#turn8').on("click", function (e) {
+      //   e.preventDefault();
+      //   $('#flipbook').turn('page', 16);
+
+      // });
+
+      $('#turn11').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 3);
+      });
+      $('#turn21').on("click", function (e) {
+        e.preventDefault();
+
+        $('#flipbook').turn('page', 4);
+
+      });
+      $('#turn31').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      })
+      $('#turn41').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      });
+
+      $('#turn51').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 4);
+
+      });
+
+      $('#turn61').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 5);
+
+      });
+
+      $('#turn71').on("click", function (e) {
+        e.preventDefault();
+        $('#flipbook').turn('page', 8);
+
+      });
+
+      // $('#turn81').on("click", function (e) {
+      //   e.preventDefault();
+      //   $('#flipbook').turn('page', 16);
+
+      // });
+    });
+  </script>
+
+  <script>
+    $(document).ready(function () {
+      const flipbook = $('#flipbook');
+      const audio = document.getElementsByClassName('audio1');
+      let pageTurnCount = 0;
+      const maxPageTurns = 15;
+
+      flipbook.turn({
+        // Your turn.js configuration options go here
+      });
+
+      // Add a page turned event listener
+      flipbook.bind('turned', function (event, page, view) {
+        pageTurnCount++;
+
+        // Play the audio only for the first maxPageTurns page turns
+        if (pageTurnCount <= maxPageTurns) {
+          playPageTurnAudio();
+        } else {
+          // Stop playing audio after the specified number of page turns
+          audio.pause();
+          audio.currentTime = 0;
+        }
+      });
+
+      function playPageTurnAudio() {
+        // Play the audio
+        audio.play();
+      }
+    });
+
+  </script>
+
+  <!-- <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.2.0/model-viewer.min.js  "></script> -->
+  <script type="text/javascript" src="../script.js"></script>
+
+
+
+</body>
+
+
+</html>

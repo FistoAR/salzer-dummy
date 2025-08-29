@@ -1,0 +1,2533 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Salzer Catalogue</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="./images/favicon_io/favicon.ico" >
+
+  <!--  Turn CSS dependencies -->
+  <link type="text/css" rel="stylesheet" href="./Turn Js Assets/css/main.css">
+  <link type="text/css" rel="stylesheet" href="./Turn Js Assets/css/lightbox.css">
+  <link type="text/css" rel="stylesheet" href="./Turn Js Assets/css/cataloguemian.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./style.css">
+<link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css'>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+
+</script>
+ 
+  <!-- <style>
+.font-impact {
+      font-family: 'Impact', sans-serif;
+    }
+  </style>
+  <style>
+  .arrow-btn {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #003366; /* dark blue */
+  border-radius: 50%;
+  background-color: #f2f2f2; /* light gray */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.arrow-icon {
+  width: 20px;
+  height: 20px;
+  stroke: #003366; /* dark blue */
+}
+
+.carousel-img {
+  width: 265px;
+  height: 265px;
+  object-fit: cover;
+  border: 2px solid #fff;
+  display: block;
+  margin: 0 auto;
+}
+
+.wrapper{
+  width:100%;
+  padding-top: 20px;
+  text-align:center;
+}
+h2{
+  font-family:sans-serif;
+  color:#fff;
+}
+.carousel{
+  width:90%;
+  margin:0px auto;
+}
+.slick-slide{
+  margin:10px;
+}
+.slick-slide img{
+  width:100%;
+  border: 2px solid #fff;
+}
+.wrapper .slick-dots li button:before {
+  font-size:20px;
+  color:white;
+}
+</style> -->
+</head>
+
+<body>
+
+  <div class="catalog-app">
+    <div id="viewer">
+
+
+      <!-- <button id="navToggle" class="nav-toggle-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger-icon">
+          <span class="hamburger-bar bar1"></span>
+          <span class="hamburger-bar bar2"></span>
+          <span class="hamburger-bar bar3"></span>
+        </span>
+      </button> -->
+      <!-- Overlay -->
+      <!-- <div id="navOverlay" class="nav-overlay"></div> -->
+      <!-- Floating Table of Contents Nav -->
+      <!-- <nav id="tocNav" class="toc-floating" aria-label="Table of Contents">
+        <div class="toc-title">Table of contents</div>
+        <ul class="toc-list">
+          <li class="tb-link" data-page="1"><a> HOME</a></li>
+          <li class="tb-link" data-page="2"><a> LIST OF SERVICES</a></li>
+          <li class="tb-link" data-page="7" data-audio-path="../audios/about_us.mp3"><a> ABOUT US</a></li>
+          <li class="tb-link" data-page="8" data-audio-path="../audios/growth_story.mp3"><a> GROWTH STORY</a></li>
+          <li class="tb-link" data-page="9" data-audio-path="../audios/industry_solution.mp3"><a> INDUSTRY SOLUTION</a></li>
+          <li class="tb-link" data-page="10" data-audio-path="../audios/applications.mp3"><a> APPLICATIONS</a></li>
+          <li class="tb-link" data-page="11" data-audio-path="../audios/services.mp3"><a> SERVICES</a></li>
+          <li class="tb-link" data-page="28" data-audio-path="../audios/products.mp3"><a> PRODUCTS</a></li>
+          <li class="tb-link" data-page="40" data-audio-path="../audios/contact_us.mp3"><a> CONTACT US</a></li>
+        </ul>
+      </nav> -->
+
+      <!-- <button id="shareBtn" class="share-btn" aria-label="Share this page"> -->
+        <!-- Replace the previous SVG in your .share-btn with this: -->
+        <!-- <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+          <defs>
+            <linearGradient id="shareGradient2" x1="0" y1="0" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#4aa2e0" />
+              <stop offset="1" stop-color="#43be9f" />
+            </linearGradient>
+          </defs>
+          <circle cx="15" cy="15" r="15" fill="url(#shareGradient2)" />
+          <g>
+            <circle cx="9" cy="15.5" r="2.5" fill="#fff" />
+            <circle cx="21" cy="8.5" r="2.5" fill="#fff" />
+            <circle cx="21" cy="21.5" r="2.5" fill="#fff" />
+            <path d="M11.2 14.2l7.6-4.2M11.2 16.8l7.6 4.2" stroke="#fff" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M11.2 14.2l7.6 13.1" opacity=".08" />
+          </g>
+        </svg> -->
+
+      <!-- </button>
+      <div class="share-menu" id="shareMenu" role="menu" aria-hidden="true">
+        <div class="share-link-row">
+          <input id="shareInput" type="text">
+          <button id="copyLinkBtn" class="copy-link-btn" role="menuitem">Copy Link</button>
+        </div>
+        <span class="copied-msg" id="copiedMsg">Copied!</span>
+      </div> -->
+
+
+      <!-- <div class="home-img-container">
+        <i class="fa-solid fa-house"></i>
+      </div> -->
+
+      <div class="full-screen">
+        <i class="fa-solid fa-expand"></i>
+      </div>
+
+      <div id="flipbook" class="ui-flipbook">
+
+
+
+<!-- ----------------------------------- -->
+
+
+
+<!-- ================================page 9 wants to replace=============================== -->
+
+
+<div class="page">
+
+  <div class="max-w-5xl mx-auto relative">
+    <!-- ROOM DISPLAY -->
+    <div id="roomDisplay" class="relative w-full h-[40%] flex items-center justify-center">
+      
+      <!-- Switch (Default) -->
+      <img id="switchImg" src="" alt="" 
+           class="absolute top-[20%] left-[20%] w-[90px] ">
+
+      <!-- Sofa -->
+      <img src="../images/salzer page 9/green sofa.png" alt="sofa" class="w-full relative z-10">
+
+      <!-- Logo -->
+      <img src="../images/salzer page 9/Frame 4.png" alt="logo" class="absolute top-2 right-8 w-[100px] z-20">
+    </div>
+  </div>
+
+  <!-- CONTROL PANEL -->
+  <div class="max-w-4xl mx-auto mt-8">
+<section class="section slider-section mx-auto w-[90%]">
+  <div class="container slider-column">
+    <div class="swiper swiper-slider ">
+      <div class="swiper-wrapper ml-10  ">
+        <div class="swiper-slide ">
+          <img  src="../images/salzer page 9/black-switch-1.png" class=" switchOption w-15 h-15 cursor-pointer shadow  hover:scale-110 transition" data-img="../images/salzer page 9/img-1.png" alt="Swiper">
+        </div>
+        <div class="swiper-slide ">
+          <img  src="../images/salzer page 9/wood-finish-switch-2.png" class="  switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-2.png" alt="Swiper">
+        </div>
+         <div class="swiper-slide ">
+          <img  src="../images/salzer page 9/red-switch-3.png" class="switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-3.png" alt="Swiper">
+         </div>
+          <div class="swiper-slide ">
+            <img  src="../images/salzer page 9/yellow-switch-4.png" class=" switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-4.png" alt="Swiper">
+          </div>
+           <div class="swiper-slide ">
+            <img  src="../images/salzer page 9/gray-switch-5.png" class=" switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-5.png" alt="Swiper">
+           </div>
+            <div class="swiper-slide "><img  src="../images/salzer page 9/blue-switch-6.png" class=" switchOption w-15 h-15 cursor-pointer shadow hover:scale-110 transition" data-img="../images/salzer page 9/img-6.png" alt="Swiper"></div>
+             <div class="swiper-slide ">
+              <img  src="../images/salzer page 9/black-switch-7.png" class=" switchOption w-15 h-15 cursor-pointer shadow  hover:scale-110 transition" data-img="../images/salzer page 9/img-7.png" alt="Swiper">
+             </div>
+           
+      </div>
+      <!-- <span class="swiper-pagination"></span> -->
+      <span class="swiper-button-prev"></span>
+      <span class="swiper-button-next "></span>
+    </div>
+  </div>
+</section>
+    <!-- Switch Options -->
+    
+  </div>
+<style>
+    #roomDisplay {
+      transition: background-color 0.8s ease-in-out; /* Smooth fade */
+    }
+  </style>
+  <div>
+     <h3 class="text-lg  mb-3 mt-[20px] w-[90%] mx-auto  uppercase ">Choose Your wall background colours</h3>
+      <div id="colorCarousel" class="flex gap-3 justify-center mt-6">
+    <div onclick="changeWall('#384A4C',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#384A4C;"></div>
+    <div onclick="changeWall('#B4A389',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#B4A389;"></div>
+    <div onclick="changeWall('#A4652D',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#A4652D;"></div>
+    <div onclick="changeWall('#192539',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#192539;"></div>
+    <div onclick="changeWall('#511301',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#511301;"></div>
+    <div onclick="changeWall('#37352F',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#37352F;"></div>
+    <div onclick="changeWall('#4D4F56',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#4D4F56;"></div>
+    <div onclick="changeWall('#935C3F',this)" class="w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#935C3F;"></div>
+  </div>
+  </div>
+  
+<script>
+  function changeWall(color, el) {
+    const room = document.getElementById("roomDisplay");
+    room.style.backgroundColor = color;
+  }
+</script>
+
+</div>
+
+
+
+<!-- ========================================================================================== -->
+
+
+
+
+<!-- ================================page 1 start============================================= -->
+ 
+<div class="page">
+<img src="../images/salzer page 1/bg-red-img.png" alt="bg-image" class="w-100%">
+<div class="absolute flex top-[0%] right-[0%] p-4 justify-between">
+  <img src="../images/salzer page 1/logo-left.png" alt="logo" class="w-[15%] "/>
+  <img src="../images/salzer page 1/logo.png" alt="logo" class="w-[30%] "/>
+</div>
+<img src="../images/salzer page 1/switch-img-1.png" alt="switch" class="absolute right-[15%] top-[20%] w-[80%]"/>
+<img src="../images/salzer page 1/switch-img.png" alt="switch" class="absolute right-[10%] top-[15%] w-[85%]"/>
+<img src="../images/salzer page 1/bottom-text.png" alt="text" class="absolute bottom-[2%]" />
+</div>
+  
+<!-- ================================page 1 end============================================= -->
+
+
+
+ <!--=====================================Page 2 Start============================================= -->
+        
+ <div class="page">
+          <div class="flex  ">
+<img src="../images/salzer profile img/NEW  CHANGED FILE SALZER.png" alt="salzer bg img" class="Page-2-Bg-Img"/>
+          <!-- <div class="profile-container"> -->
+    <!-- Profile Logo (Image) -->
+    <div class="page-2-profile-header mt-5 p-2">
+      <img src="../images/salzer profile img/TITLE.png" alt="Profile Logo" class="mb-0 w-40 ">
+      <div >
+<div class=" p-2 absolute top-20 left-19 right-1 bg-white w-[100] h-auto  ">
+   <div class="p-2 ">
+      <img src="../images/salzer profile img/BODY.png" alt="Since 1985" class="mt-[2px]  w-20"> 
+    </div>
+
+  <div class="grid grid-cols-4 gap-2 page_image1 ">
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 1.png" alt="img1" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 2.png" alt="img2" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 3.png" alt="img3" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 4.png" alt="img4" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 5.png" alt="img5" class="object-cover "></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 6.png" alt="img6" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 7.png" alt="img7" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 8.png" alt="img8" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 9.png" alt="img9" class="object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG10.png" alt="img10" class=" object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 11.png" alt="img11" class=" object-cover"></div>
+  <div class="overflow-hidden w-full h-16 popup_images1"><img src="../images/salzer profile img/IMG 12.png" alt="img12" class=" object-cover"></div>
+</div>
+
+
+<div class=" mt-5 text-[10px]  text-xs text-gray-500 reveal-text1 text-justify">
+      <p class="leading-3.5 text-[10px]  text-xs">
+        Salzer Electronics Limited was established in 1985 in technical collaboration with a German Industrial Switchgear manufacturing company. Today Salzer has emerged as a Leading Electrical Installation Product Manufacturer. Salzer has been at the forefront of technological advancements catering to almost all aspects of the Indoor & Outdoor Electrical requirements of the Building & Construction Industry, Industrial & Automobile component segments.
+      </p>
+
+      <p class="leading-3 mt-2 text-[10px]  text-xs"><strong class="text-gray-700">"Our Vision</strong><br>
+      is to be a Global Electrical Solutions Company, most admired for its People Performance and Values.”</p>
+
+      <div class="leading-3 mt-2  "><p class="text-black text-bold text-[10px]  text-xs ">Engineering Excellence</p><br>
+     <p class="text-[10px]  text-xs">Manufacturing infrastructure facilities duly supported by modern techniques like TQM, TPM, Six Sigma, Lean Manufacturing & 6-S. Multi-barrier quality checks to ensure that the entire product range conforms to stringent quality parameters. Continuous up gradation at all levels by the implementation and maintenance of Total Quality Management. Quality certifications such as CB, CE, UL, CSA, S Mark on applicable range of products. Dedication to continuous product development through innovation and setting new benchmarks. A full-fledged R&D centre that is recognized by the Department of Scientific & Industrial Research Government of India. Self sufficient and a captive Tool Room, Sophisticated in-house type testing laboratory with test capacity up to 400 Amps as per various IS & IEC standards.</p> 
+      </div>
+    
+    </div>
+   </div>
+           <!-- Footer Text -->
+               <div>
+                <img src="../images/salzer profile img/BOTTOM TEXT.png" class=" absolute w-[35%]  bottom-5 right-5"/>
+          </div>
+      </div>
+      
+    </div>
+    
+    </div>
+    </div>
+ <!-- ========================================Page 2 End===============================================-->
+<!-- ==============================================page 3 start======================================== -->
+<div class="page ">
+  <div class="flex page3_text text-justify">
+    <div class=" w-[1440px] h-[1080px] ">
+      <div class="flex p-[38px] pl-[19px] pb-[19px] gap-[10px]">
+        <div>
+          <img src="../images/salzer page3/header icon.png"/>
+        </div>
+        <div>
+          <div class="w-[95%]">
+            <img src="../images/salzer page3/header.png"/>
+            <h2 class="text-[19px] mt-[19px]  text-[#24413c] font-impact line-reveal3">
+              Powering Progress Since 1985
+            </h2>
+            <p class="text-[10px] mt-[19px] leading-[15px] line-reveal3 text-gray-500">
+              Salzer is a leading manufacturer of electrical insulation products, serving the 
+              building, industrial, and automotive sectors. Founded in technical collaboration 
+              with a German switchgear company, Salzer blends engineering excellence with 
+              global standards and innovation.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ml-[58px]">
+        <h3 class="text-[15px] font-semibold ml-[38px] page3_h3 line-reveal3">Why Choose Salzer?</h3>
+        <ul class="space-y-[4px] text-[10px] mt-[10px] leading-[19px] page3_ul text-gray-500">
+          <li class="flex items-start line-reveal3">
+            <img src="../images/salzer page3/icon.png" alt="icon" class="w-[23px] mr-[15px]" />
+            <span>Market Leader in Rotary Switches (30% share).</span>
+          </li>
+          <li class="flex items-start line-reveal3">
+            <img src="../images/salzer page3/icon.png" alt="icon" class="w-[23px] mr-[15px]" />
+            <span>Asia’s Largest Producer of Cable Ducts.</span>
+          </li>
+          <li class="flex items-start line-reveal3">
+            <img src="../images/salzer page3/icon.png" alt="icon" class="w-[23px] mr-[15px]" />
+            <span>RoHS Compliant & UL Certified Products.</span>
+          </li>
+          <li class="flex items-start line-reveal3">
+            <img src="../images/salzer page3/icon.png" alt="icon" class="w-[23px] mr-[15px]" />
+            <span>Govt. Recognized R&D Center.</span>
+          </li>
+          <li class="flex items-start line-reveal3">
+            <img src="../images/salzer page3/icon.png" alt="icon" class="w-[23px] mr-[15px]" />
+            <span>25%+ Exports Worldwide.</span>
+          </li>
+          <li class="flex items-start line-reveal3">
+            <img src="../images/salzer page3/icon.png" alt="icon" class="w-[23px] mr-[15px]" />
+            <span>Trusted by Indian Railways & Nuclear Power Corporation.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="bg-[#24413c] w-[480px] h-[1080px]">
+      <img src="../images/salzer page3/salzer logo.png" alt="salzer_logo" class="w-[70%] mx-auto p-[10px] bg-white" />
+    </div>
+  </div>
+
+  <div class=" ">
+    <img class="absolute bottom-[90px] left-[100px] w-[70%]   page2_Img1 right-image3" 
+         src="../images/salzer page3/NEW  CHANGED FILE SALZER.png" alt="salzar-img"/>
+
+    <div class="absolute bottom-[5px] w-[70%] left-[50px] flex gap-[2px] page2_Img2 right-image3_2">
+      <img src="../images/salzer page3/img1.png" alt="img1" class="w-[96px] h-[77px] bg-white border border-[4px] border-white page3_img3"/>
+      <img src="../images/salzer page3/img 2.png" alt="img2" class="w-[96px] h-[77px] bg-white border border-[4px] border-white page3_img3"/>
+      <img src="../images/salzer page3/img 3.png" alt="img3" class="w-[96px] h-[77px] bg-white border border-[4px] border-white page3_img3"/>
+      <img src="../images/salzer page3/img 4.png" alt="img4" class="w-[96px] h-[77px] bg-white border border-[4px] border-white page3_img3"/>
+      <img src="../images/salzer page3/img 5.png" alt="img5" class="w-[96px] h-[77px] bg-white border border-[4px] border-white page3_img3"/>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- ================================================page 3 end =======================================  -->
+<!-- ==============================page 4 start========================================================== -->
+
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 ">
+
+    <!-- Left Side -->
+      <div class="overflow-hidden">
+    <img src="../images/salzer page4/NEW  CHANGED FILE SALZER.png" alt="person" class="-mt-[115px]">
+  </div>
+
+
+    <!-- Right Side -->
+    <div class="md:col-span-3   md:p-4 md:pt-[9.6px] reveal-text4 ">
+      
+      <!-- Header -->
+       <div class="flex gap-2 p-4 pb-0 pt-0 ">
+        <img src="../images/salzer page3/header icon.png" alt="icon" class="w-[38.4px]"/>
+          <h2 class="text-l text-gray-800 uppercase font-impact">Modular Switches</h2>
+       </div>
+      
+      <div class="flex items-center gap-4 mt-[9.6px] ">
+        <img src="../images/salzer page4/switch bg.png" alt="logo" class="w-13 ">
+        
+        <div>
+          <img src="../images/salzer page4/img 6.png" class=" w-[60px] text-green-700 "></img>
+          <p class="text-gray-600 text-[8px] mt-[9.6px]">A Premium Range of elegantly crafted <br> Switches, Sockets, Plates & Accessories</p>
+        </div>
+      </div>
+
+      <!-- Switches Section -->
+      <!-- Header Section -->
+  <div class="w[100%]  reveal-text4">
+    <div class="flex  border border-gray-300 border-x-0 mt-[8px]   items-center text-[9.6px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[18.8px] py-[3.84px] pt-[5.76px]">Switches</h2>
+      <div class=" text-gray-400 text-[9px]  ml-[38.4px] px-[3.4px]">HSN CODE : 85365090</div>
+      <div class="text-[9px] text-gray-400  justify-end pl-[76.8px]">PRICE IN</div>
+    </div>
+
+    <!-- Table -->
+    <div class=" border-gray-300 text-[9.6px]">
+    
+        <div class="flex">
+         <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page4/switch 1.png" alt="switch-Image" class="w-[25px] h-[50px] mt-4 "/>
+            <img src="../images/salzer page4/sw2itch 2.png" alt="switch-Image" class="w-[25px] h-[50px] mt-4 "/>
+          </div>
+          <div class="w-full">
+           
+            <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+              <div class="py-[3.84px] text-gray-400 col-span-1 text-left">Code</div>
+              <div class="py-[3.84px] text-gray-400 col-span-4">Description - Module Size</div>
+              <div class="py-[3.84px] text-gray-400 col-span-1">MRP/Unit</div>
+              <div class="py-[3.84px] text-gray-400 col-span-1">Std. Pack</div>
+            </div>
+              <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS101</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX 1 Way Switch - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">108.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS201</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">20A 1 Way Switch - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">154.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS101L</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX 1 Way Switch with Indication - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">135.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS201L</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">20AX 1 Way Switch with Indication - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">182.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+           
+         
+        
+          </div>
+        </div>
+         
+
+        <!-- -------------------second switch-------------------- -->
+
+
+        <div class="flex">
+          <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page4/switch 3.png" alt="switch-Image" class="w-[25px] h-[50px] mt-2 "/>
+            <img src="../images/salzer page4/switch 4.png" alt="switch-Image" class="w-[25px] h-[50px] mt-2 "/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t  border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS102</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX 2 Way Switch - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">133.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS202</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">20A 2 Way Switch - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">182.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+              
+           
+         
+        
+          </div>
+        </div>
+
+        <!-- ----------------------third switch-------------------  -->
+
+
+
+        <div class="flex">
+           <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page4/switch 5.png" alt="switch-Image" class="w-[25px] h-[50px] mt-4 "/>
+            <img src="../images/salzer page4/switch 6.png" alt="switch-Image" class="w-[25px] h-[50px] mt-4 "/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS10B</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10A Bell Push  Switch - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">133.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+              
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS10BL</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10A Bell Push Switch with Indication - 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">149.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+           
+         
+        
+          </div>
+        </div>
+</div>
+       </div>
+
+        <!-- --------------------------------mega-switches---------- -->
+
+<div class="w[100%] mt-[10px] reveal-text4">
+    <div class="flex  border border-gray-300 border-x-0    items-center text-[9.6px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[8px] py-[3.84px] pt-[5.76px]"> MEGA Switches</h2>
+      <div class=" text-gray-400 text-[9px]  ml-[38.4px] px-[3.4px]">HSN CODE : 85365090</div>
+      <div class="text-[9px] text-gray-400  justify-end pl-[76.8px]">PRICE IN</div>
+    </div>
+
+    <!-- Table -->
+    <div class=" border-gray-300 text-[9.6px]">
+    
+        <div class="flex">
+         <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page4/switch 7.png" alt="switch-Image" class="w-[70px] h-[40px] mt-4"/>
+          </div>
+          <div class="w-full">
+              <div class="grid grid-cols-7 border-b border-t border-gray-300 mt-[9.2px] text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS1012</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX Mega 1 way switch - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">144.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS2012</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">20A Mega 1 way switch - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">166.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS101L2</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX Mega 1 way switch with Ind.- 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">166.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS201L2</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">20 Mega 1 way switch with Ind. - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">200.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+          </div>
+        </div>
+    
+
+        <!-- -------------------second switch-------------------- -->
+
+
+        <div class="flex">
+          <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page4/switch 8.png" alt="switch-Image" class="w-[70px] h-[40px] mt-4 "/>
+           
+          </div>
+          <div class="w-full mt-[9.2px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t  border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS1022</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX Mega 2 way switch - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">149.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS2022</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">20A Mega 2 way switch - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">200.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+              <div class="grid grid-cols-7 border-b border-t  border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS10B2</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10A Mega Bell Push switch - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">149.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS10B2L</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10A Mega Bell Push with Ind. - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">198.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+          </div>
+        </div>
+
+        <!-- ----------------------third switch-------------------  -->
+
+
+
+        <div class="flex">
+           <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page4/switch 9.png" alt="switch-Image" class="w-[70px] h-[40px] mt-4 "/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS32D</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">32A Double Pole with Ind. - 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">380.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+              
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS10M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Multi Control Bedroom Switch -2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">508.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>      
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+      <!-- Footer Icons -->
+      <div class="flex justify-center gap-[19.2px] mt-[9.92px]">
+        <div class="">
+          <img src="../images/salzer page4/bottom img 1.png" alt="icon1" class="w-[38.4px] h-[38.4px] zoom-image">
+          <p class="text-[5.76px] mt-[9.6px] ">Rotary Switches</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page4/bottom img 2.png" alt="icon2" class="w-[38.4px] h-[38.4px] zoom-image">
+          <p class="text-[5.76px] mt-[9.6px] ">Load Break Switches</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page4/bottom img 3.png" alt="icon3" class="w-[38.4px] h-[38.4px] zoom-image">
+          <p class="text-[5.76px] mt-[9.6px] ">Cable Ducts</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page4/vbsfb.png" alt="icon4" class="w-[38.4px] h-[38.4px] zoom-image">
+          <p class="text-[5.76px] mt-[9.6px] ">Terminal Connectors</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page4/ffjf.png" alt="icon3" class="w-[38.4px] h-[38.4px] zoom-image">
+          <p class="text-[5.76px] mt-[9.6px] ">Photovoltaic Isolator</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page4/ifhbuhf.png" alt="icon4" class="w-[38.4px] h-[38.4px] zoom-image">
+          <p class="text-[5.76px] mt-[9.6px] ">Contactors & OLR's</p>
+        </div>
+        
+      </div>
+
+    </div>
+  </div>
+
+<!-- ===============================page 4 end======================================================================= -->
+<!-- ==================================================page 5 start============================================== -->
+
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 ">
+
+    <!-- Left Side -->
+     <div class="md:col-span-3  mt-0 md:p-4 md:pt-[4.8px]">
+      
+      <!-- Header -->
+       <div class="flex gap-[28.8px] mt-0 reveal-text4">
+       <div class="mt-0">
+         <img src="../images/salzer page 5/switch logo.png" alt="icon" class="w-[50.8px] ml-[19.2px] "/>
+       </div>
+       <div class="flex gap-3 mt-[15.8px]">
+         <img src="../images/salzer page 5/logo 1].png" alt="icon" class="w-[28.8px] h-[28.8px]"/>
+          <img src="../images/salzer page 5/logo 2.png" alt="icon" class="w-[28.8px] h-[28.8px]"/>
+           <img src="../images/salzer page 5/logo 3.png" alt="icon" class="w-[28.8px] h-[28.8px]"/>
+            <img src="../images/salzer page 5/logo 4.png" alt="icon" class="w-[28.8px] h-[28.8px]"/>
+             <img src="../images/salzer page 5/logo 5.png" alt="icon" class="w-[28.8px] h-[28.8px]"/>
+
+       </div>
+          
+       </div>
+      
+      
+
+      <!-- Switches Section -->
+
+      <!--------------- POWER SOCKETS ----------------------->
+  <div class="w[100%] reveal-text4  mt-[25px] ">
+    <div class="flex  border border-gray-300 border-x-0 mt-[15px]   items-center text-[10px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[8px] px-[2px] py-[1.px] pt-[5.76px]">POWER SOCKETS</h2>
+      <div class=" text-gray-400 text-[8px] pt-[5.76px] ml-[.2px] px-[19.2px]">HSN CODE: 85365090</div>
+      <div class="text-[8px] text-gray-400 pt-[5.76px] justify-end pl-[144px]">PRICE IN</div>
+    </div>
+
+    <!-- Table -->
+    <div class=" border-gray-300 text-[8px]">
+         <!-- -------------------first switch-------------------- -->
+        <div class="flex gap-4 mt-[15px]">
+         <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 1.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 2.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full">
+           
+            <div class="grid grid-cols-7 border-b border-gray-300 ">
+              <div class="py-[1.92px] text-gray-400 col-span-1 text-left">CODE</div>
+              <div class="py-[1.92px] text-gray-400 col-span-4">DESCRIPTION - MODULE SIZE</div>
+              <div class="py-[1.92px] text-gray-400 col-span-1">MRP/UNIT</div>
+              <div class="py-[1.92px] text-gray-400 col-span-1">STD.PACK</div>
+            </div>
+              <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASO063</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">6A 3 Pin Socket - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">145.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10   </div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASO16</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">6/16A Combination Socket - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">254.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASO16E</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">6/16A Combination Socket (Elevated) - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">272.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+           
+    
+
+
+        
+          </div>
+        </div>
+         
+
+        <!-- -------------------second switch-------------------- -->
+
+
+        <div class="flex gap-4 mt-[10px]">
+          <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 3.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 4.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full mt-[9.6px] ">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t  border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASO16C</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">6/16A Combination Socket - 3M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">278.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASO25</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">16A Socket (Tested up to 25 Amps) - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">351.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+              
+           
+         
+        
+          </div>
+        </div>
+
+        <!-- ----------------------third switch-------------------  -->
+
+
+
+        <div class="flex gap-4  mt-[10px]">
+           <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 5.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 6].png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full mt-[9.6px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">AUSB1</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">USB Socket 2000mA 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">1042.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+              
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">AUSB</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">USB Socket 2000mA 2 Ports - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">1703.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">5</div>
+              </div>
+           
+         
+        
+          </div>
+        </div>
+        </div>
+       </div>
+
+        <!-- --------------------------------communication sockets---------- -->
+
+
+
+
+<div class="w[100%] mt-[15.6px] reveal-text4">
+    <div class="flex  border border-gray-300 border-x-0    items-center text-[8 px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[8px] px-[4.8px] py-[1.92px] pt-[5.76px]">COMMUNICATION SOCKETS</h2>
+      <div class=" text-gray-400 text-[8px] pt-[5.76px] ml-[19.2px] px-[19.2px]">HSN CODE: 85389000</div>
+      
+
+    </div>
+
+    <!-- Table -->
+     <!-- ---------------------------------first switch------------------  -->
+    <div class=" border-gray-300 text-[8px]  mt-[10px]">
+    
+        <div class="flex gap-4">
+        <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 7.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] py-[vw] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 8.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] py-[vw] mt-[4.8px]"/>
+          </div>
+          <div class="w-full">
+              <div class="grid grid-cols-7 border-b border-t border-gray-300 mt-[4.8px]">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ATJ4</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">RJ11 Telephone Jack 4 Wire - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">164.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">20</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ATJ2</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">RJ11 Telephone Jack 2 Wire - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">133.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">20</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ATJ2T</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">RJ11 Telephone Twin Jack 2 Wire - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">252.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">20</div>
+              </div>
+               
+          </div>
+        </div>
+    
+
+        <!-- -------------------second switch-------------------- -->
+
+
+        <div class="flex gap-4  mt-[10px]">
+          <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 9.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 10.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full mt-[9.6px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t  border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ACOJ</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">RJ45 Computer Jack - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">215.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">20</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ACOJ6</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">RJ45 Computer Jack Cat 6-1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">578.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">20</div>
+              </div>
+          </div>
+        </div>
+
+        <!-- ----------------------third switch-------------------  -->
+
+
+
+        <div class="flex gap-4  mt-[10px]">
+           <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 11.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 12.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full mt-[9.6px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ATVS</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">TV Socket-1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">133.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">20</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ACO</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">Cord Outlet - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">98.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">40</div>
+              </div>      
+          </div>
+        </div>
+
+ <!-- ----------------------forth switch-------------------  -->
+        <div class="flex gap-4  mt-[10px]">
+           <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 13.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 14.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full mt-[9.6px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASOA</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">Audio Socket - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">78.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">ASOD</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">DVD Socket - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">82.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>      
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+<!-- -------------------------------------Fan regulators-------------------  -->
+    <div class="w[100%] mt-[15.6px] reveal-text4">
+
+    <div class="flex  border border-gray-300 border-x-0    items-center text-[8px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[8px] px-[28.8px] py-[1.92px] pt-[5.76px]">FAN REGULATORS</h2>
+      <div class=" text-gray-400 text-[8px] pt-[5.76px] ml-[19.2px] px-[19.2px]">HSN CODE: 85365090</div>
+      
+    </div>
+
+    <!-- Table -->
+    <div class=" border-gray-300 text-[8px]">
+    
+        <div class="flex gap-4  mt-[10px]">
+        <div class="flex mr-[9.6px]">
+            <img src="../images/salzer page 5/switch 15.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+            <img src="../images/salzer page 5/switch 16.png" alt="switch-Image" class="w-[30.2px] h-[30.8px] p-[0.96px] mt-[4.8px]"/>
+          </div>
+          <div class="w-full">
+
+              <div class="grid grid-cols-7 border-b border-t border-gray-300 mt-[9.6px]">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">AFRG1</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">Step Type Fan Regulator - 1M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">375.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">10</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">AFRGF</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">Step Type Fan Regulator Full Rotation - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">610.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">5</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300">
+                <div class="py-[1.92px] text-gray-400 col-span-1 text-left">AFRGE</div>
+                <div class="py-[1.92px] text-gray-400 col-span-4">Fan Regulator for Energy Saving Fans - 2M</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">711.00</div>
+                <div class="py-[1.92px] text-gray-400 col-span-1">5</div>
+              </div>
+          </div>
+        </div>
+        </div>
+        </div>
+
+
+
+
+      <!-- Footer Icons -->
+      <div class="flex justify-center gap-[9.6px] mt-[15.8px]">
+        <div class="">
+          <img src="../images/salzer page 5/img 1.png" alt="icon1" class="w-[30.8px] h-[30.8px] zoom-image ">
+          <p class="text-[3.84px] mt-[4.8px] ">MCB's & MPCB's</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page 5/img 2.png" alt="icon2" class="w-[30.8px] h-[30.8px] zoom-image">
+          <p class="text-[3.84px] mt-[4.8px] ">Relays & Relay Modules</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page 5/img 3.png" alt="icon3" class="w-[30.8px] h-[30.8px] zoom-image">
+          <p class="text-[3.84px] mt-[4.8px] ">Limit/Foot Switches</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page 5/img 4.png" alt="icon4" class="w-[30.8px] h-[30.8px] zoom-image">
+          <p class="text-[3.84px] mt-[4.8px] ">Transformers & Chokes/Inductors/Reactors</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page 5/img 5.png" alt="icon3" class="w-[30.8px] h-[30.8px] zoom-image">
+          <p class="text-[3.84px] mt-[4.8px] ">Toroidal transformers & CT's</p>
+        </div>
+        <div class="">
+          <img src="../images/salzer page 5/img 6.png" alt="icon4" class="w-[30.8px] h-[30.8px] zoom-image">
+          <p class="text-[3.84px] mt-[4.8px] ">Plugs & Sockets</p>
+        </div>
+        
+      </div>
+
+    </div>
+
+    <!-- Right Side -->
+   
+    <div class=" overflow-hidden">
+
+        <img src="../images/salzer page 5/NEW  CHANGED FILE SALZER.png" alt="person" class="-mt-[115.2px] ">
+    </div>
+  </div>
+
+<!-- ==================================================page 5 end============================================== -->
+<!-- ==================================================page 6 start============================================== -->
+
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 ">
+
+    <!-- Left Side -->
+      <div class="overflow-hidden">
+    <img src="../images/salzer page 6/side bar.png" alt="person" class="h-full">
+  </div>
+
+
+    <!-- Right Side -->
+    <div class="md:col-span-3   md:p-4 md:pt-[9.6px]">
+      
+      <!-- Header -->
+      
+     
+        
+        <div class="flex items-center gap-[70%] right-image3-2">
+        <img src="../images/salzer page 6/text.png" alt="logo" class="w-13 ">
+        <img src="../images/salzer page 6/img 1.png" class=" w-[60px] justify-end "></img>
+      </div>
+      
+      
+
+      <!-- Switches Section -->
+      <!-- Header Section -->
+  <div class="w[100%] right-image3 ">
+    <div class="flex  border border-gray-300 border-x-0 mt-[8px]   items-center text-[9.6px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[4.8px] py-[3.84px] pt-[5.76px]">Support Modules</h2>
+      
+      <div class="text-[9px] text-gray-400  justify-end pl-[240px]">PRICE IN</div>
+    </div>
+
+    <!-- Table -->
+    <div class=" border-gray-300 text-[9.6px] ">
+    
+        <div class="flex">
+          <div>
+          <p class="text-gray-400 text-[9px] mt-1 text-center ">HSN CODE</p>
+         <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page 6/switch 1.png" alt="switch-Image" class="w-[35px] h-[50px] mt-1 "/>
+            <img src="../images/salzer page 6/switch 2.png" alt="switch-Image" class="w-[35px] h-[50px] mt-1"/>
+          </div>
+          </div>
+          
+          <div class="w-full  ">
+
+            <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+              <div class="py-[3.84px] text-gray-400 col-span-1 text-left">CODE</div>
+              <div class="py-[3.84px] text-gray-400 col-span-4">DESCRIPTION-MODULE SIZE</div>
+              <div class="py-[3.84px] text-gray-400 col-span-1">MRP/UNIT</div>
+              <div class="py-[3.84px] text-gray-400 col-span-1">STD PACK</div>
+            </div>
+
+              <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ADR1</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Incandescent Dimmer 100W-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">370.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">AD400</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Incandescent Dimmer 400W-2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">507.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">5</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">AD1000</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Incandescent Dimmer 1000W-3M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">730.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">5</div>
+              </div>
+          </div>
+        </div>
+         
+
+        <!-- -------------------second switch-------------------- -->
+
+
+        <div class="flex ">
+          <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page 6/switch 3.png" alt="switch-Image" class="w-[35px] h-[50px] mt-5"/>
+            <img src="../images/salzer page 6/switch 4.png" alt="switch-Image" class="w-[35px] h-[50px] mt-5"/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+
+              <div class="grid grid-cols-7 border-b border-t  border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ANL</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Night Light 2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">116:00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">5</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ASL</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Skirting Light Hi Power LED-2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">490.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">5</div>
+              </div>
+              <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ASL3</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Skirting Light-Hi Power LED-3M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">512.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">5</div>
+              </div>
+          </div>
+        </div>
+
+        <!-- ----------------------third switch-------------------  -->
+
+
+
+        <div class="flex">
+           <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page 6/switch 5.png" alt="switch-Image" class="w-[35px] h-[50px] mt-8"/>
+            <img src="../images/salzer page 6/switch 6.png" alt="switch-Image" class="w-[35px] h-[50px] mt-8"/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+           
+            
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS101LD</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX Switch with "Do not disturb 1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">148.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+        
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">FS101LM</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">10AX Switch with "Make my room-IM</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">148.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+              
+           <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ALIRD</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">LED Indicator with "Do not disturb 1M.</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">129.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+
+              <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ALIGM</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">LED Indicator with "Make my room"-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">129.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+         
+        
+          </div>
+        </div>
+
+
+<!-- --------------------------forth switch-------------------------- -->
+        <div class="flex">
+           <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page 6/switch 7.png" alt="switch-Image" class="w-[35px] h-[50px] mt-5"/>
+            <img src="../images/salzer page 6/switch 8.png" alt="switch-Image" class="w-[35px] h-[50px] mt-5"/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ALIR</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">LED Indicator Red-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">116.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ALIG</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">LED Indicator Green-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">116.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+
+           <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ABZR</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Buzzer-2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">188.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">5</div>
+              </div>
+         
+        
+          </div>
+        </div>
+
+<!-- -----------------------------------fifth switch------------------------------- -->
+
+
+        <div class="flex">
+           <div class="flex mr-[19.2px]">
+            <img src="../images/salzer page 6/switch 9.png" alt="switch-Image" class="w-[35px] h-[50px] mt-5"/>
+            <img src="../images/salzer page 6/switch 10.png" alt="switch-Image" class="w-[35px] h-[50px] mt-5"/>
+          </div>
+          <div class="w-full mt-[18.8px]">
+
+              <div class="grid grid-cols-7 border-b border-t   border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">AFU06</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">6/16 A Fuse Unit-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">152.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+    
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ABP</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Blank Plate-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">29.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">50</div>
+              </div>
+
+              <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">ABP2</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Blank Plate-2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">47.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">20</div>
+              </div>
+         
+        
+          </div>
+        </div>
+
+
+
+</div>
+       </div>
+
+        <!-- --------------------------------MODULAR MCB'S---------- -->
+
+<div class="w[100%] mt-[10px] right-image3-2">
+    <div class="flex  border border-gray-300 border-x-0    items-center text-[9.6px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[8px] py-[3.84px] pt-[5.76px]">MODULAR MCB'S</h2>
+      <div class=" text-gray-400 text-[9px]  ml-[38.4px] px-[3.4px]">HSN CODE: 85362030</div>
+      
+    </div>
+
+    <!-- Table -->
+    <div class=" border-gray-300 text-[9.6px] ">
+    
+        <div class="flex">
+         <div class="flex mr-[19.2px]">
+             <img src="../images/salzer page 6/switch 11.png" alt="switch-Image" class="w-[35px] h-[50px] mt-4"/>
+            <img src="../images/salzer page 6/switch 12.png" alt="switch-Image" class="w-[35px] h-[50px] mt-4"/>
+          </div>
+          <div class="w-full mt-[20px]">
+               <div class="grid grid-cols-7 border-t border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">MCBSXXM</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Single Pole in 10, 16, 20, 25 & 32 Amps-1M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">455.00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+               <div class="grid grid-cols-7 border-b border-gray-300 text-[8px]">
+                <div class="py-[3.84px] text-gray-400 col-span-1 text-left">MCBDXXM</div>
+                <div class="py-[3.84px] text-gray-400 col-span-4">Double Pole in 10, 16, 20, 25 & 32 Amps-2M</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">876,00</div>
+                <div class="py-[3.84px] text-gray-400 col-span-1">10</div>
+              </div>
+          </div>
+        </div>
+
+      </div>
+    <div class="w[100%] mt-[10px] right-image3-2">
+      <div class="flex  border border-gray-300 border-x-0    items-center text-[9.6px]  text-white  ">
+       <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[20px] py-[3.84px] pt-[5.76px]">FOOT LIGHT</h2>
+       <div class=" text-gray-400 text-[9px]  ml-[38.4px] px-[3.4px]">HSN CODE: 85389000</div>
+     
+     </div>
+          <div class="flex mr-[19.2px] gap-4 right-image3 ">
+             <img src="../images/salzer page 6/switch 13.png" alt="switch-Image" class="w-[70px] h-[80px] p-4 pl-0"/>
+             <div class="flex flex-row gap-2 mt-[10px]">
+              <div class=" text-[8px] ">
+                <div class="py-[3.84px] text-green-900 font-semibold text-left">LOUVER PLATE</div>
+                <div class="py-[3.84px] text-gray-400">CODE: AFL</div>
+                <div class="py-[3.84px] text-gray-400">Foot Light Louver Plate</div>
+                <div class="py-[3.84px] text-gray-400">MRP: Rs. 310,00/- Unit</div>
+              </div>
+               <div class="  text-[8px]">
+                <div class="py-[3.84px] text-green-900 font-semibold text-left">METAL BOX</div>
+                <div class="py-[3.84px] text-gray-400">CODE: MBGSFL</div>
+                <div class="py-[3.84px] text-gray-400">Foot Light Metal Box (with Lamp holder)</div>
+                <div class="py-[3.84px] text-gray-400">MRP: Rs. 242.00/-Unit</div>
+              </div>
+             </div>
+             
+          </div>
+            
+              
+     </div>
+    </div>
+
+
+      
+
+    </div>
+  </div>
+
+<!-- ==================================================page 6 end============================================== -->
+<!-- ==================================================page 7 start============================================== -->
+
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-5 ">
+
+   
+
+
+    <!-- left Side -->
+    <div class="md:col-span-4  md:p-4 md:pt-[9.6px]">
+      
+      <!-- Header -->
+
+        <div class="flex gap-2 p-4 pb-0 pt-0 right-image3">
+        <img src="../images/salzer page3/header icon.png" alt="icon" class="w-[38.4px]"/>
+          <h2 class="text-l text-gray-800 uppercase font-impact">Range of plates</h2>
+       </div>
+      
+      
+
+      <!-- Switches Section -->
+
+      <div class="flex gap-20 mt-3 right-image3-2">
+        <div>
+          <img src="../images/salzer page 7/switch_logo.png" alt="switch_logo" class="w-[30px]"/>
+        </div>
+        <div class="flex gap-[20px] justify-end mt-[10px]">
+          <img src="../images/salzer page 7/switch-1.png" alt="switch_logo" class="w-[30px]"/>
+          <img src="../images/salzer page 7/switch-2.png" alt="switch_logo" class="w-[30px]"/>
+          <img src="../images/salzer page 7/switch-3.png" alt="switch_logo" class="w-[30px]"/>
+          <img src="../images/salzer page 7/switch-4.png" alt="switch_logo" class="w-[30px]"/>
+          <img src="../images/salzer page 7/switch-5.png" alt="switch_logo" class="w-[30px]"/>
+          <img src="../images/salzer page 7/switch-6.png" alt="switch_logo" class="w-[30px]"/>
+          <img src="../images/salzer page 7/switch-7.png" alt="switch_logo" class="w-[30px]"/>
+
+        </div>
+      </div>
+      <!-- Header Section -->
+  <div class="w[100%]  right-image3-2 ">
+    <div class="flex gap-5 border border-gray-300 border-x-0 mt-[8px]   items-center text-[9.6px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[8px] px-[4.8px] py-[3.84px] pt-[5.76px]">Colour plates</h2>
+      <div class="text-[8px] text-gray-400  ">HSN CODE : 85389000</div>
+      <div class="text-[8px] text-gray-400 flex items-center gap-1">Other colours can be Custom made<img src="../images/salzer page 7/colors-box.png" alt="color-box" class="h-4 w-15"/></div>
+      
+    </div>
+
+    <!-- Table -->
+
+    <div class="text-gray-500 ">
+    <table class="min-w-full border border-x-0  text-[8px] text-center">
+      <thead>
+        <tr class=" text-gray-700 border-gray-300 border-t-0">
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">MODULE</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">CODE</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">WF</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">GB</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">RD</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">YW</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">DG</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">BL</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">BK</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">1 Module</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">EP01<span class="text-green-600">XX</span></td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">196.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">196.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">116.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">2 Module</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">EP02<span class="text-green-600">XX</span></td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">196.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">196.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">116.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">116.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">3 Module</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">EP03<span class="text-green-600">XX</span></td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">248.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">248.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">135.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">135.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">135.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">135.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">135.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">4 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">EP04<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">294.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">294.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">158.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">158.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">158.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">158.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">158.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">4 Module Spl.</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">EP04S<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">302.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">302.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">185.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">185.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">185.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">185.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">185.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">6 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1 ">EP06<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">415.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">415.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">226.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">226.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">226.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">226.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">226.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">8 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1 ">EP08<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">559.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">559.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">8V Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">EP4V<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">559.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">559.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">286.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">12 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">EP06<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">686.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">686.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">353.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">353.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">353.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">353.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">353.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">16 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1 ">EP88<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">731.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">731.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">414.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">414.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">414.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">414.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">414.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">18 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">EP99<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">815.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">815.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">497.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">497.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">497.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">497.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">497.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="flex justify-between text-[8px] text-gray-400 mt-1">
+      <p>Replace <span class="text-green-600 font-semibold">XX</span> with relevant colour codes</p>
+      <p>Standard pack 10 Nos.</p>
+    </div>
+
+    <div class="flex justify-between px-2 mt-2 ">
+      <img src="../images/salzer page 7/img-1.png" alt="switch" class="w-12"/>
+      <img src="../images/salzer page 7/img-2.png" alt="switch" class="w-12"/>
+      <img src="../images/salzer page 7/img-3.png" alt="switch" class="w-12"/>
+      <img src="../images/salzer page 7/img-4.png" alt="switch" class="w-12"/>
+    </div>
+  </div>
+       </div>
+
+        <!-- ------------------------------------------ -->
+<div>
+<div class="w[100%] mt-[5px] right-image3">
+    <div class="flex  border border-gray-300 border-x-0    items-center text-[9.6px]  text-white  ">
+      <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[8px] py-[3.84px] pt-[5.76px]">glass plates</h2>
+      <div class=" text-gray-400 text-[9px]  ml-[38.4px] px-[3.4px]">HSN CODE: 85389000</div>
+</div>
+
+ <div class="text-gray-500">
+    <table class="min-w-full border border-x-0  text-[8px] text-center">
+      <thead>
+        <tr class=" text-gray-700 border-gray-300 border-t-0">
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">MODULE</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">CODE</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">WH</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">BK</th>
+          <th class="border border-b border-x-0 border-gray-300 px- py-1">BR</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">2. Module</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">GP02<span class="text-green-600">XX</span></td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">862.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">862.00</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">862.00</td>
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">3 Module</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">GP03<span class="text-green-600">XX</span></td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">1216.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">1216.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">1216.00</td>
+
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">4 Module</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">GP04<span class="text-green-600">XX</span></td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">1513.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">1513.00</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">1513.00</td>
+
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+
+
+
+
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">6 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">GP06<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">1848.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">1848.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">1848.00</td>
+
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">8 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">GP08<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">2289.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">2289.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">2289.00</td>
+
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">12 Module</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1 ">GP66<span class="text-green-600">XX</span></td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">2870.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">2870.00</td>
+          <td class="border  border-b border-x-0 border-gray-300 px- py-1">2870.00</td>
+
+        </tr>
+        
+      </tbody>
+    </table>
+
+    <div class="flex justify-between text-[8px] text-gray-400 mt-1">
+      <p>Replace <span class="text-green-600 font-semibold">XX</span> with relevant colour codes</p>
+      <p>Standard pack 5 Nos.</p>
+    </div>
+  </div>
+</div>
+
+
+    <!-- coloured components -->
+    
+    <div class="w[100%] right-image3-2">
+      <div class="flex  border border-gray-300 border-x-0    items-center text-[9.6px]  text-white  ">
+       <h2 class="font-semibold uppercase bg-[#0f3d3e] text-[9px] px-[20px] py-[3.84px] pt-[5.76px]">coloured components</h2>
+       <div class=" text-gray-400 text-[9px]  ml-[38.4px] px-[3.4px]">HSN CODE: 85365090</div>
+     </div>
+     <div class="flex">
+      <div class="flex gap-3 mt-3">
+        <img src="../images/salzer page 7/bottom-1.png" alt="color-componets" class="w-10 h-10"/>
+        <img src="../images/salzer page 7/bottom-2.png" alt="color-componets" class="w-10 h-10"/>
+        <img src="../images/salzer page 7/bottom-3.png" alt="color-componets" class="w-10 h-10"/>
+      </div>
+      <div class="text-gray-500 ml-6">
+    <table class="min-w-full  border border-x-0  text-[8px] text-center">
+      <thead>
+        <tr class=" text-gray-700 border-gray-300 border-t-0  ">
+          <th class="border border-b border-x-0 border-gray-300 px-8 py-1">DESCRIPTION</th>
+          <th class="border border-b border-x-0 border-gray-300 px-8 py-1">MRP/Unit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">1 Module Product</td>
+          <td class="border border-b border-x-0  border-gray-300 px- py-1">Rs. 42.00 Extra</td>
+
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">2 Module Product</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">Rs. 54.00 Extra</td>
+
+
+        </tr>
+        <tr class=" text-gray-400 border-gray-300">
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">3 Module Product</td>
+          <td class="border border-b border-x-0 border-gray-300 px- py-1">Rs. 67.00 Extra</td>
+        </tr>
+
+      </tbody>
+    </table>
+
+    <div class="flex justify-end text-[8px] text-gray-400 mt-1">
+      <p>Minimum Order Qty 500 Nos each</p>
+    </div>
+  </div>
+     </div>
+             
+     </div>
+    </div>
+
+    </div>
+
+
+
+     <!-- Right Side -->
+      <div class="overflow-hidden">
+    <img src="../images/salzer page 7/side bar.png" alt="person" class="h-full w-full">
+  </div>
+  </div>
+
+
+
+ <!-- ==================================================page 7 end============================================== -->
+
+ <!-- ==================================================page 8 start============================================== -->
+
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-5 ">
+
+     <!-- Right Side -->
+      <div class=" relative overflow-hidden">
+    <img src="../images/salzer page 8/side bar.png" alt="person" class="h-full w-full">
+    
+  </div>
+<img src="../images/salzer page 8/top-img-2.png" alt="top-light" class="absolute top-0 left-20 w-[20%]"/>
+
+    <!-- left Side -->
+    <div class="md:col-span-4   md:p-4 md:pt-[9.6px] down-image">
+      <div><img src="../images/salzer page 8/header.png" alt="header" class="w-[40%] mt-[20%] p-2"/></div>
+
+      <div>
+        <div><img src="../images/salzer page 8/title-1.png" alt="title" class="down-image"/></div>
+        <div class="flex justify-between">
+          <div class="flex justify-center items-center">
+            <img src="../images/salzer page 8/img-1.png" alt="box-img" class="w-[50%] h-[50%]  justify-center "/>
+          </div>
+          
+          <img src="../images/salzer page 8/table-1.png" alt="table" class="w-[70%]"/>
+        </div>
+      </div>
+
+
+      <div>
+
+        <div><img src="../images/salzer page 8/title-2.png" alt="title" class="mt-4 down-image"/></div>
+        <div>
+          <img src="../images/salzer page 8/img-2.png" alt="box-img" class="w-[60%] h-[50%] mr-0 ml-auto mt-2"/>
+          <img src="../images/salzer page 8/table-2.png" alt="table" class="w-[70%] mr-0 ml-auto mt-2"/>
+        </div>
+
+      </div>
+
+
+
+      <div class="down-image"><img src="../images/salzer page 8/bottom-img.png" alt="text" class="w-[50%] mt-[40px] mr-0 ml-auto mb-0"/></div>
+
+     
+             
+     </div>
+    </div>
+
+
+
+<!-- ==================================================page 8 end============================================== -->    
+<!-- ==================================================page 9 start============================================== -->
+<div class="page">
+  
+  <div class="">
+
+<div class="max-w-5xl mx-auto  ">
+  
+  <!-- ROOM DISPLAY -->
+  <div id="roomDisplay" class="relative w-full h-[40%] flex items-center justify-center" style="background-color:#2d5a27;">
+    
+    <!-- Switch (Default) -->
+    <img id="switchImg" src="../images/salzer page 9/img-1.png" alt="switch" class="right-image3-2 absolute top-[15%] left-[15%] w-[80px]">
+
+    <!-- Sofa -->
+    <img src="../images/salzer page 9/green sofa.png" alt="sofa" class=" w-[100%]">
+
+   
+
+    <!-- Logo -->
+    <img src="../images/salzer page 9/Frame 4.png" alt="logo" class="absolute top-0 right-8 w-[100px]">
+  </div>
+
+  <!-- CONTROL PANEL -->
+  <div class="p-6 mt-8 ">
+    
+    <!-- Switch Selector -->
+    <!-- <h3 class="text-lg font-semibold mb-3">Choose Switch Finish</h3> -->
+     <!-- <div class="wrapper">
+  <h2>Slick Carousel Example</h2>
+  <div class="carousel">
+    <div><img class="carousel-img" src="https://picsum.photos/300/200?random=1"></div>
+    <div><img class="carousel-img" src="https://picsum.photos/300/200?random=2"></div>
+    <div><img class="carousel-img" src="https://picsum.photos/300/200?random=3"></div>
+    <div><img class="carousel-img" src="https://picsum.photos/300/200?random=4"></div>
+    <div><img class="carousel-img" src="https://picsum.photos/300/200?random=5"></div>
+    <div><img class="carousel-img" src="https://picsum.photos/300/200?random=6"></div>
+  </div>
+
+  <button class="arrow-btn">
+    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="8 4 16 12 8 20" />
+    </svg>
+  </button>
+</div> -->
+<style>
+  #switchCarousel {
+    display: flex;
+    gap: 0.75rem; /* gap-3 */
+    overflow: hidden; /* hide extra images */
+    transition: transform 0.5s ease; /* smooth slide */
+    width: calc(5 * 4rem + 4 * 0.75rem); /* show only 5 images at a time */
+    /* 5 * image-width(4rem = w-16) + 4 gaps(0.75rem = 12px each) */
+    margin-left: 5%;
+  }
+  #switchCarousel img {
+    flex-shrink: 0;
+  }
+</style>
+
+<div class="relative w-[90%] mx-auto mt-8 px-4 ">
+  <!-- Left Arrow -->
+  <button onclick="rotateSwitches(-1)" 
+    class="absolute -left-6 top-1 w-10 h-10 flex items-center justify-center hover:scale-110 transition z-10">
+    <img src="../images/salzer page 9/arrow_back_ios_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg"/>
+  </button>
+
+  <!-- Switch Carousel -->
+  <div id="switchCarousel">
+    <img src="../images/salzer page 9/black-switch-1.png" onclick="changeSwitch('../images/salzer page 9/img-1.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+    <img src="../images/salzer page 9/wood-finish-switch-2.png" onclick="changeSwitch('../images/salzer page 9/img-2.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+    <img src="../images/salzer page 9/red-switch-3.png" onclick="changeSwitch('../images/salzer page 9/img-3.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+    <img src="../images/salzer page 9/yellow-switch-4.png" onclick="changeSwitch('../images/salzer page 9/img-4.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+    <img src="../images/salzer page 9/gray-switch-5.png" onclick="changeSwitch('../images/salzer page 9/img-5.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+    <img src="../images/salzer page 9/blue-switch-6.png" onclick="changeSwitch('../images/salzer page 9/img-6.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+    <img src="../images/salzer page 9/black-switch-7.png" onclick="changeSwitch('../images/salzer page 9/img-7.png',this)" class="w-16 h-12 cursor-pointer hover:scale-110"/>
+  </div>
+
+  <!-- Right Arrow -->
+  <button onclick="rotateSwitches(1)" 
+    class="absolute -right-6 top-1 w-10 h-10 flex items-center justify-center hover:scale-110">
+    <img src="../images/salzer page 9/arrow_forward_ios_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg"/>
+  </button>
+</div>
+
+<script>
+  let currentIndex = 0;
+  const visibleCount = 5; // show 5 at a time
+  const carousel = document.getElementById("switchCarousel");
+  const items = carousel.querySelectorAll("img");
+  const totalItems = items.length;
+  const itemWidth = items[0].offsetWidth + 12; // width + gap (12px = gap-3)
+
+  function rotateSwitches(direction) {
+    const maxIndex = totalItems - visibleCount;
+
+    if (direction === 1 && currentIndex < maxIndex) {
+      currentIndex++;
+    } else if (direction === -1 && currentIndex > 0) {
+      currentIndex--;
+    }
+
+    carousel.style.transform = `translateX(-${currentIndex * itemWidth}px)`;
+  }
+
+  // function changeSwitch(imgPath, el) {
+  //   document.getElementById("switchImg").src = imgPath;
+  //   carousel.querySelectorAll('img').forEach(e => e.classList.remove('ring-2','ring-black'));
+  //   el.classList.add('ring-2','ring-black');
+  // }
+</script>
+
+<!-- <script>
+  function rotateSwitches(direction) {
+    const carousel = document.getElementById("switchCarousel");
+    if (direction === 1) {
+      // Move first to last
+      carousel.appendChild(carousel.firstElementChild);
+    } else {
+      // Move last to first
+      carousel.insertBefore(carousel.lastElementChild, carousel.firstElementChild);
+    }
+  }
+
+  function changeSwitch(imgPath, el) {
+    document.getElementById("switchImg").src = imgPath;
+    document.querySelectorAll('#switchCarousel img').forEach(e => e.classList.remove('ring-2','ring-black'));
+    el.classList.add('ring-2','ring-black');
+  }
+</script> -->
+
+<div>
+ <!-- Wall Color Selector -->
+    <h3 class="text-lg  mb-3 mt-[20px] w-[90%] mx-auto  uppercase ">Choose Your wall background colours</h3>
+    <div class="relative w-[90%] mx-auto mt-6 p-4">
+  <!-- Left Arrow -->
+  <button onclick="rotateColors(-1)" 
+    class="absolute -left-6 top-1/4  w-10 h-10  flex items-center justify-center  hover:scale-110 transition z-10">
+       <img src="../images/salzer page 9/arrow_back_ios_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg " class=""/>
+
+  </button>
+
+  <!-- Color Carousel -->
+  <div id="colorCarousel" class=" line-reveal9 flex gap-3 transition-transform duration-500 page_image1">
+    <div onclick="changeWall('#384A4C',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#384A4C;"></div>
+    <div onclick="changeWall('#B4A389',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#B4A389;"></div>
+    <div onclick="changeWall('#A4652D',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#A4652D;"></div>
+    <div onclick="changeWall('#192539',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#192539;"></div>
+    <div onclick="changeWall('#511301',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#511301;"></div>
+    <div onclick="changeWall('#37352F',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#37352F;"></div>
+    <div onclick="changeWall('#4D4F56',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#4D4F56;"></div>
+    <div onclick="changeWall('#935C3F',this)" class=" popup_images1 w-12 h-12 rounded cursor-pointer hover:scale-110 transition" style="background:#935C3F;"></div>
+  </div>
+
+  <!-- Right Arrow -->
+  <button onclick="rotateColors(1)" 
+    class="absolute -right-6 top-1/4  w-10 h-10  flex items-center justify-center hover:scale-110 transition  z-10">
+        <img src="../images/salzer page 9/arrow_forward_ios_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg"/>
+
+  </button>
+</div>
+
+<script>
+  function rotateColors(direction) {
+    const carousel = document.getElementById("colorCarousel");
+    if (direction === 1) {
+      // Move first to last
+      carousel.appendChild(carousel.firstElementChild);
+    } else {
+      // Move last to first
+      carousel.insertBefore(carousel.lastElementChild, carousel.firstElementChild);
+    }
+  }
+
+  function changeWall(color, el) {
+    const room = document.getElementById("roomDisplay");
+    room.style.backgroundColor = color;
+
+    // Highlight active swatch
+    document.querySelectorAll('#colorCarousel div').forEach(e => e.classList.remove('ring-2','ring-black'));
+    el.classList.add('ring-2','ring-black');
+  }
+</script>
+
+
+</div>
+  </div>
+</div>
+
+</div>
+</div>
+
+
+
+<!-- ==================================================page 9 end============================================== -->
+<!-- ==================================================page 10 start============================================== --> 
+ 
+
+
+ <div class="page">
+       <!-- Full Page Container -->
+  <div class="relative w-full h-screen">
+
+    <!-- Background Image -->
+    <img src="../images/salzer page 10/bg.png" 
+         alt="background" 
+         class="w-full h-full object-cover">
+
+    <!-- Top Right Logo -->
+    <img src="../images/salzer page 10/logo2.png" 
+         alt="salzer logo" 
+         class="absolute  top-[.3%] right-[3%] w-[10%] md:w-[20%]">
+
+    <!-- Switch Image (center-left) -->
+    <img src="../images/salzer page 10/switch-top.png" 
+         alt="switch" 
+         class=" absolute fixed top-[25%] left-[28%] w-[15%] md:w-[20%]">
+
+   
+
+    <!-- Bottom Text Block -->
+    <!-- Bottom BG Image -->
+
+<img src="../images/salzer page 10/bottom-bg.png" 
+     alt="bottom background" 
+     class=" fixed absolute bottom-0 left-0 w-full h-auto">
+<!-- Text Over It -->
+
+   <!-- Bottom Green Switch -->
+    <img src="../images/salzer page 10/switch bottom.png" 
+         alt="switch green" 
+         class=" absolute bottom-[-2%] fixed  w-[22%] md:w-[60%] ">
+        <img src="../images/salzer page 10/bottom-text.png" alt="text" class="absolute bottom-[6%] fixed right-image3 w-[50%] right-[4%] "/>
+
+  </div>
+  <div class="gradient"></div>
+    </div>
+   
+
+<!-- ==================================================page 10 end============================================== -->
+<!-- ==================================================page 11 start============================================== -->
+
+
+ <div class="page">
+  <div class="gradient"></div>
+      <div>
+        <img src="../images/salzer page 11/bg-img.png" alt="background-img" class="h-100% w-100%" >
+        <img src="../images/salzer page 11/bottom-bg.png" alt="white backgrund img" class="  absolute bottom-[0%]"/>
+        <img src="../images/salzer page 11/bottom-text.png" alt="text" class="right-image3 absolute bottom-[4%] w-[50%] left-[5%]"/>
+        <img src="../images/salzer page 11/bottom-switch.png" alt="switch" class="absolute  bottom-[1%] w-[50%] right-[1%]"/> 
+      </div>
+    </div>
+
+
+
+<!-- ==================================================page 11 end============================================== --> 
+<!-- ==================================================page 12 start============================================== --> 
+
+ <div class="page bg-white flex flex-col justify-between ">
+
+  <!-- Top Section -->
+  <div class="flex justify-between items-start p-8">
+    <!-- Left Logo -->
+    <img src="../images/salzer page 12/top-logo.png" alt="logo" class="w-[20%] h-auto right-image3_2"/>
+
+    <!-- Right Logo -->
+    <img src="../images/salzer page 12/top-right-logo.png" alt="logo" class="w-[30%] h-auto right-image3"/>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="flex flex-col">
+    <!-- Green Contact Strip -->
+    <img src="../images/salzer page 12/green-contact.png" alt="contact" class="w-full h-100% right-image3_2"/>
+
+    <!-- Bottom Image -->
+    <img src="../images/salzer page 12/bottom-img.png" alt="bottom" class="w-[90%] mx-auto pb-2 h-100% right-image3"/>
+  </div>
+
+</div>
+
+
+<!-- ==================================================page 12 end============================================== --> 
+
+        <a ignore="1" class="ui-arrow-control ui-arrow-next-page"></a>
+        <a ignore="1" class="ui-arrow-control ui-arrow-previous-page"></a>
+      </div>
+    </div>
+  </div>
+
+  <audio id="audio" src="./assets/pageflip.mp3"></audio>
+
+  <audio id="infoAudio" preload="auto"></audio>
+
+  <!--  Turn Js dependencies -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <script type="text/javascript" src="Turn Js Assets/js/jquery-2.0.3.min.js"></script>
+  <script type="text/javascript" src="Turn Js Assets/js/underscore-min.js"></script>
+  <script type="text/javascript" src="Turn Js Assets/js/backbone-min.js"></script>
+  <script type="text/javascript" src="Turn Js Assets/js/turn.min.js"></script>
+  <script type="text/javascript" src="Turn Js Assets/js/app.js"></script>
+  <script type="text/javascript">
+    FlipbookSettings = {
+      options: {
+        width: 1100,
+        height: 690
+      },
+
+      shareMessage: 'Introducing turn.js 5 - HTML5 Library for Flipbooks.',
+
+      table: [{
+        text: 'Cover',
+        page: 1
+      },
+      {
+        text: 'About Company',
+        page: 2
+      },
+      {
+        text: 'Agriculture',
+        page: 4
+      },
+      {
+        text: 'Irrigation',
+        page: 6
+      },
+      {
+        text: 'Pumb Starters',
+        page: 12
+      },
+      {
+        text: 'Pumb Controllers',
+        page: 16
+      },
+      {
+        text: 'Domestic',
+        page: 19
+      },
+      {
+        text: 'waterpumbControllers',
+        page: 21
+      },
+      {
+        text: 'timers',
+        page: 24
+      },
+      {
+        text: 'waterlevelControllers',
+        page: 27
+      },
+      {
+        text: 'blog&Client',
+        page: 31
+      },
+      {
+        text: 'onsite&connect',
+        page: 33
+      },
+      {
+        text: 'contact',
+        page: 34
+      },
+      ],
+
+      pageFolder: 'content/catalog/'
+    };
+
+    $(window).load(function (event) {
+      $("#flipbook .page-1").addClass('animation-on');
+    });
+
+
+ 
+
+    $(".home-img-container").on("click", function () {
+      // Flip to the first page
+      $('#flipbook').turn('page', 1);
+    });
+
+    $('.full-screen').on('click', function () {
+      window.parent.postMessage({ action: "toggleFullscreen" }, "*");
+    });
+
+
+    $(document).ready(function () {
+      const flipbook = $('#flipbook');
+      const audio = document.getElementById('audio');
+
+      flipbook.bind('turning', function () {
+        if (audio) {
+          audio.currentTime = 0;
+          audio.play();
+        }
+      });
+    });
+
+    // page content animations
+    $('#flipbook').bind('turned', function (event, page, view) {
+      // resetPageImages();
+      console.log("Page turned to: " + page);
+      if (page === 2 || page === 3) {
+        page2_1_Animation();
+        Page2_2_Animation();
+        Page3_1_Animation();
+        Page3_2_Animation();
+        Page3_3_Animation()
+        // page1_2_Animation();
+        // animation
+      }
+      else if(page === 4 || page === 5){
+        Page4_1_Animation();
+        Page4_2_Animation()
+      }
+      else if(page === 6 || page === 7){
+       Page6_1_Animation();
+       Page6_2_Animation()
+      }
+      else if(page === 8 || page === 9){
+       Page8_1_Animation();
+       Page9_1_Animation();
+      Page9_2_Animation()
+
+      }
+      else if(page === 10 || page === 11){
+       Page10_1_Animation();
+       Page10_2_Animation();
+       Page11_1_Animation()
+
+      }
+      else if(page === 12 || page === 13){
+       Page12_1_Animation();
+       Page12_2_Animation()
+      }
+      
+      else{
+        // clearAnimation();
+      } 
+    });
+
+    function page2_1_Animation() {
+      gsap.fromTo('.page_image1 .popup_images1',
+        { opacity: 0, scale: 0.5 },
+        {
+          opacity: 1,
+          scale: 1,
+          duration: 0.75,
+          stagger: 0.15,
+          ease: "power3.out"
+        }
+      );
+      gsap.fromTo('.page_image1 .popup_images1',
+        { opacity: 0, scale: 0.5 },
+        {
+          opacity: 1,
+          scale: 1,
+          duration: 0.75,
+          stagger: 0.15,
+          ease: "power3.out"
+        }
+      );
+    }
+ function Page2_2_Animation() {
+  gsap.fromTo('.reveal-text1',
+    { opacity: 0, y: 100 },   // starting state
+    {
+      opacity: 1,
+      y: 0,
+      duration: 1,
+      stagger: 0.1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page3_1_Animation() {
+  gsap.fromTo('.line-reveal3',
+    { opacity: 0, y: 50 },   // start: hidden + moved down
+    {
+      opacity: 1,
+      y: 0,
+      duration: 0.8,
+      stagger: 0.2,          // reveal line by line
+      ease: "power3.out"
+    }
+  );
+}
+function Page3_2_Animation() {
+  gsap.fromTo('.right-image3',
+    { opacity: 0, x: 200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page3_3_Animation() {
+  gsap.fromTo('.right-image3_2',
+    { opacity: 0, x: -200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page4_1_Animation() {
+  gsap.fromTo('.zoom-image',
+    { opacity: 0, scale: 0.3 },   // start bigger & hidden
+    {
+      opacity: 1,
+      scale: 1,                   // zoom out to normal size
+      duration: 1.2,
+      ease: "power3.out"
+    }
+  );
+}
+ function Page4_2_Animation() {
+  gsap.fromTo('.reveal-text4',
+    { opacity: 0, y: 50 },   // starting state
+    {
+      opacity: 1,
+      y: 0,
+      duration: 1,
+      stagger: 0.1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page6_1_Animation() {
+   gsap.fromTo('.right-image3',
+    { opacity: 0, y: 50 },   // starting state
+    {
+      opacity: 1,
+      y: 0,
+      duration: 1,
+      stagger: 0.1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page6_2_Animation() {
+  gsap.fromTo('.right-image3-2',
+    { opacity: 0, y: 50 },   // starting state
+    {
+      opacity: 1,
+      y: 0,
+      duration: 1,
+      stagger: 0.1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page8_1_Animation() {
+  gsap.fromTo('.down-image',
+    { opacity: 0, y: -200 },   // start above (hidden top)
+    {
+      opacity: 1,
+      y: 0,                    // move down to normal position
+      duration: 1.2,
+      ease: "power3.out"
+    }
+  );
+}
+function Page8_1_Animation() {
+  gsap.fromTo('.down-image',
+    { opacity: 0, y: 50 },   // starting state
+    {
+      opacity: 1,
+      y: 0,
+      duration: 1,
+      stagger: 0.1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page9_1_Animation() {
+  gsap.fromTo('.page_image1 .popup_images1',
+        { opacity: 0, scale: 0.5 },
+        {
+          opacity: 1,
+          scale: 1,
+          duration: 0.75,
+          stagger: 0.15,
+          ease: "power3.out"
+        }
+      );
+      gsap.fromTo('.page_image1 .popup_images1',
+        { opacity: 0, scale: 0.5 },
+        {
+          opacity: 1,
+          scale: 1,
+          duration: 0.75,
+          stagger: 0.15,
+          ease: "power3.out"
+        }
+      );
+}
+function Page9_2_Animation() {
+  gsap.fromTo('.right-image3_2',
+    { opacity: 0, x: -200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+
+  }
+function Page10_1_Animation() {
+  gsap.fromTo('.right-image3',
+    { opacity: 0, x: 200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page10_2_Animation() {
+  gsap.fromTo('.right-image3_2',
+    { opacity: 0, x: -200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+
+  }
+  function Page11_1_Animation() {
+  gsap.fromTo('.zoom-image',
+    { opacity: 0, scale: 0.3 },   // start bigger & hidden
+    {
+      opacity: 1,
+      scale: 1,                   // zoom out to normal size
+      duration: 1.2,
+      ease: "power3.out"
+    }
+  );
+}
+function Page12_1_Animation() {
+  gsap.fromTo('.right-image3',
+    { opacity: 0, x: 200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+}
+function Page12_2_Animation() {
+  gsap.fromTo('.right-image3_2',
+    { opacity: 0, x: -200 },   // start off-screen (right side)
+    {
+      opacity: 1,
+      x: 0,
+      duration: 1,
+      ease: "power3.out"
+    }
+  );
+
+  }
+
+    $('#flipbook').bind('turning', function (event, page, view) {
+      // resetPageImages();
+       // Clear or reset before the page turns
+    });
+
+
+  </script>
+ 
+<script>
+  const switchImg = document.getElementById("switchImg");
+  const options = document.querySelectorAll(".switchOption");
+
+  // ✅ Preload all switch images once (cached in memory)
+  const preloaded = {};
+  options.forEach(option => {
+    const imgSrc = option.getAttribute("data-img");
+    const img = new Image();
+    img.src = imgSrc;
+    preloaded[imgSrc] = img;
+  });
+
+  options.forEach(option => {
+    option.addEventListener("click", () => {
+      const newSrc = option.getAttribute("data-img");
+
+      // ✅ Prevent reload if already the same
+      if (switchImg.src.includes(newSrc)) return;
+
+      // ✅ Ensure image is already loaded from cache
+      if (preloaded[newSrc].complete) {
+        // Fade out current image
+        switchImg.classList.remove("fade-in");
+        switchImg.classList.add("fade-out");
+
+        setTimeout(() => {
+          switchImg.src = newSrc;
+          switchImg.classList.remove("fade-out");
+          switchImg.classList.add("fade-in");
+        }, 300);
+      }
+    });
+  });
+
+  // ✅ Wall color (no caching issue)
+  function changeWall(color, el) {
+    const room = document.getElementById("roomDisplay");
+    if (room.style.backgroundColor === color) return;
+    room.style.backgroundColor = color;
+  }
+</script>
+
+<style>
+  .fade-in {
+    opacity: 1;
+    transition: opacity 0.4s ease-in;
+  }
+  .fade-out {
+    opacity: 0;
+    transition: opacity 0.4s ease-out;
+  }
+</style>
+
+
+  <script src="./script.js"></script>
+   <script src='https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js'></script>
+  <script>
+    const swiper = new Swiper(".swiper-slider", {
+  // Optional parameters
+  centeredSlides: true,
+  slidesPerView: 4,
+  grabCursor: true,
+  freeMode: false,
+  loop: true,
+  mousewheel: false,
+  keyboard: {
+    enabled: true
+  },
+
+  // Enabled autoplay mode
+  // autoplay: {
+  //   delay: 3000,
+  //   disableOnInteraction: false
+  // },
+
+  // If we need pagination
+  // pagination: {
+  //   el: ".swiper-pagination",
+  //   dynamicBullets: false,
+  //   clickable: true
+  // },
+
+  // If we need navigation
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev"
+  },
+
+  // Responsive breakpoints
+  breakpoints: {
+    640: {
+      slidesPerView: 4,
+      spaceBetween: 20
+    },
+    1024: {
+      slidesPerView: 3,
+      spaceBetween: 20
+    }
+  }
+});
+  </script>
+
+</body>
+
+</html>messag

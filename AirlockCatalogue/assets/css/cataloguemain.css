@@ -1,0 +1,967 @@
+@font-face {
+    font-family: 'TTBold';
+    src: url('../../../assets/fonts/TT\ Octosquares\ Trial\ Bold.ttf') format('truetype');
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* --------------------------------------------------------- Page 1  ------------------------------------------------ */
+
+.home_container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.background {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+}
+
+.logo {
+    height: fit-content;
+    width: fit-content;
+    position: relative;
+    top: 0.3rem;
+    left: 2rem;
+}
+
+.logo img {
+    width: 9rem;
+    height: auto;
+}
+
+.logo p {
+    color: white;
+    position: absolute;
+    top: 4.1rem;
+    font-family: "kanit";
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+    left: 15px;
+}
+
+.content {
+    right: 2.5rem;
+    top: 2rem;
+    position: absolute;
+}
+
+.content p {
+    font-family: "kanit";
+    font-size: 18px;
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 25px;
+}
+
+.centertext {
+    position: relative;
+    height: fit-content;
+    width: 100%;
+    top: 8%;
+    left: 0;
+}
+
+.shade {
+    width: 50%;
+    height: auto;
+    position: absolute;
+    top: -0.850rem;
+}
+
+.ce {
+    width: 2.7rem !important;
+    height: auto;
+    position: absolute;
+    right: 4.6rem !important;
+    top: 0.8rem;
+}
+
+.centertext_text {
+    position: absolute;
+    height: fit-content;
+    width: 100%;
+    top: 22%;
+    left: 0;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.centertext_text h1 {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "kanit";
+    letter-spacing: 2%;
+    left: 2rem;
+    top: 0.3rem;
+    position: absolute;
+}
+
+
+.centertext_text span {
+    font-family: "Montserrat", serif;
+    letter-spacing: 2%;
+    font-size: 54px;
+    font-weight: bolder;
+    position: absolute;
+    top: 0.1rem;
+    left: 15.5rem;
+    color: white;
+}
+
+
+.centertext_text img {
+    width: 2.5rem;
+    height: auto;
+    position: absolute;
+    right: 8rem;
+    top: 0.8rem;
+}
+
+.para {
+    width: 80%;
+    position: absolute;
+    top: 38%;
+    left: 3rem;
+    padding: 1rem;
+}
+
+.para p {
+    color: #FFFEFE;
+    font-family: 'TTBold';
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.para #top-quotes {
+    width: 1rem;
+    height: auto;
+    position: absolute;
+    top: -2px;
+    left: -3px;
+}
+
+.para #bot-quotes {
+    width: 1rem;
+    height: auto;
+    position: absolute;
+    rotate: 180deg;
+    top: 7rem;
+    left: 10rem;
+}
+
+.pump {
+    height: auto;
+    width: 60%;
+    position: absolute;
+    bottom: -0.5rem;
+    right: 1.5rem;
+}
+
+.pump img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* ------------------------------------------ Page 2  ------------------------------------------ */
+
+.container1 {
+    width: 100%;
+    padding: 12px;
+    position: absolute;
+    height: 100%;
+}
+
+.img2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.tocsection {
+    margin-left: 8%;
+}
+
+.toc {
+    text-align: left;
+    font-size: 28px;
+    font-weight: 600;
+    font-family: "Lexend", sans-serif;
+    color: #FFFFFF;
+    margin-bottom: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.content-list {
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.item {
+    display: flex;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: "Lexend", sans-serif;
+    color: #FFFFFF;
+    margin: 16px 0;
+    text-align: end;
+    justify-content: flex-end;
+
+}
+
+.item span:first-of-type {
+    text-align: center;
+    white-space: nowrap;
+    margin: 0 10px;
+    font-weight: 400;
+}
+
+.circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: transparent;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    font-weight: 400;
+    border: 1px solid #FFFFFF;
+    flex-shrink: 0;
+    padding: 10px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.circle:hover {
+    background-color: #ffffff;
+    color: #000;
+    transform: scale(1.2);
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.image-container {
+    width: 55%;
+    position: absolute;
+    height: auto;
+    display: flex;
+    top: 58%;
+    left: 3%;
+}
+
+
+.pump1 {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    transform: scaleX(-1); 
+}
+
+
+
+/* ---------------------------------------- Page 3 ------------------------------------------- */
+
+.background-2 {
+    height: auto;
+    width: 100%;
+    position: absolute;
+}
+
+.parent {
+    width: 100%;
+    height: 100%;
+    box-shadow: -10px 0 15px rgba(0, 0, 0, 0.1), 10px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.top {
+    flex: 65%;
+    position: relative;
+    z-index: 11;
+    align-items: end;
+    display: flex;
+    padding: 4rem 1.5rem 0.5rem 1.5rem;
+}
+
+.bott {
+    flex: 35%;
+    position: relative;
+    z-index: 22;
+}
+
+.bott h1 {
+    font-family: "Lexend";
+    font-weight: 400;
+    font-size: 20px;
+    color: #484646;
+    text-transform: uppercase;
+}
+
+.bott h1 span {
+    color: #0671CE;
+}
+
+.cont {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    z-index: 999;
+    position: relative;
+}
+
+.top img {
+    width: 100%;
+
+}
+
+.top h1 {
+    position: absolute;
+    font-size: 32px;
+    font-weight: 400;
+    top: 1.5rem;
+    left: 1.5rem;
+    font-family: "Lexend";
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.bott img {
+    width: 0.5rem;
+    height: auto;
+}
+
+.bott h1 {
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: 'Montserrat';
+    margin: 10px 15px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.lines {
+    display: flex;
+    width: 100%;
+    padding: 3px 20px;
+    column-gap: 10px;
+    line-height: 18px;
+}
+
+.lines span {
+    font-weight: bolder;
+}
+
+.lines p {
+    font-size: 11px;
+    font-family: 'kanit';
+    font-weight: 300;
+    color: #484646;
+
+}
+
+.page-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #4BA9E4;
+    color: #3D3A3A;
+    font-size: 11px;
+    font-weight: 400;
+    font-family: "Kanit";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    position: absolute;
+    bottom: 1%;
+    left: 5%;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+
+/* ------------------------------------------------ Page 4  --------------------------------------------- */
+
+.background-3 {
+    width: 80%;
+    height: auto;
+    position: absolute;
+    object-fit: contain;
+    right: 0;
+    bottom: 0;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 999;
+    padding: 0.2rem 1.5rem;
+
+}
+
+.container h2 {
+    font-family: 'Lexend';
+    font-size: 16px;
+    font-weight: 400;
+    color: #0671CE;
+    margin-top: 2%;
+}
+
+.hold,
+.hold1,
+.hold2,
+.hold3 {
+    width: 100%;
+    height: 27%;
+    display: flex;
+    flex-wrap: wrap;
+    font-family: 'kanit';
+    font-size: 11px;
+    border-top: 1px solid rgb(223, 223, 223);
+    margin-top: 6px;
+    padding: 10px 0 0 0;
+    column-gap: 40px;
+    font-weight: 300;
+    color: #242020;
+}
+
+.hold1 {
+    height: auto !important;
+}
+
+.hold2 {
+    height: auto !important;
+    margin-bottom: 7px;
+}
+
+.hold3 {
+    height: auto !important;
+    width: 50% !important;
+}
+
+.hold .sub,
+.hold1 .sub,
+.hold2 .sub {
+    width: 45%;
+}
+
+.hold .sub1 {
+    width: 100%;
+    line-height: 14px;
+
+}
+
+.hold img,
+.hold1 img,
+.hold2 img,
+.hold3 img {
+    width: 10px;
+    height: auto;
+}
+
+.lines-3 {
+    display: flex;
+    width: 100%;
+    padding: 5px 0;
+    column-gap: 10px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    position: relative;
+}
+
+.footer p {
+    font-family: "kanit";
+    font-weight: 400;
+    font-size: 22px;
+    color: #FFFFFF;
+    margin-top: 17%;
+    margin-right: 40%;
+    text-transform: uppercase;
+}
+
+.pump2 {
+    position: absolute;
+    right: 2.5rem;
+    bottom: 0.2rem;
+    width: 40%;
+    height: auto;
+}
+
+.page-number1 {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 400;
+    font-family: "Kanit";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    position: absolute;
+    bottom: -1%;
+    right: -2%;
+    text-align: center;
+}
+
+/* ------------------------------ Page 5 -------------------------------------------- */
+
+.background-page5 {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.page5-container {
+    position: relative;
+    z-index: 999;
+    height: 100%;
+    width: auto;
+}
+
+.text-content {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-family: "kanit";
+    font-weight: 400;
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.image-5 {
+    width: 100%;
+    height: 41%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-5 img {
+    width: 70%;
+    height: auto;
+    margin-top: -5%;
+    margin-left: -8%;
+}
+
+.bot-container {
+    margin-top: 2rem;
+    height: 27%;
+    width: 80%;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.lines-5-1 {
+    display: flex;
+}
+
+.back-img {
+    position: absolute;
+    height: auto;
+    width: 100%;
+    z-index: -9999;
+}
+
+.inside-cont {
+    padding: 1rem;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+
+.inside-cont .ptag {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: 'Lexend';
+    color: #484646;
+}
+
+.inside-cont div {
+    column-gap: 14px;
+}
+
+.inside-cont p {
+    font-size: 14px;
+    font-weight: 300;
+    font-family: 'kanit';
+    line-height: 15px;
+    color: #484646;
+}
+
+.lines-5-1 img {
+    width: 13px;
+    height: auto;
+}
+
+.page-number2 {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 400;
+    font-family: "Kanit";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    position: absolute;
+    bottom: 1.5%;
+    left: 3%;
+    text-align: center;
+}
+
+/* ---------------------------------------- Page 6  ------------------------------- */
+
+.background-6 {
+    height: 100%;
+    width: auto;
+    position: absolute;
+}
+
+.container-6 {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 999;
+}
+
+.text-cont {
+    display: flex;
+    height: 15%;
+    justify-content: space-between;
+    font-family: 'Montserrat';
+    padding: 1rem 2rem;
+    color: white;
+    font-size: 20px;
+}
+
+.text-cont div {
+    display: flex;
+    text-align: end;
+    flex-direction: column;
+}
+
+.drawing {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.drawing img {
+    width: 80%;
+
+}
+
+.table {
+    height: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.table img {
+    width: 90%
+}
+
+.text {
+    width: 100%;
+    height: 10%;
+    padding: 0.5rem 0 0 1.7rem;
+    row-gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.text p {
+    font-family: 'kanit';
+    font-size: 11px;
+    color: white;
+    font-weight: 200;
+}
+
+
+/* ----------------------------------------   Page 7    -------------------------------------- */
+
+.diverterhead {
+    font-family: "Lexend";
+    font-weight: 500;
+    font-size: 28px;
+    margin: auto;
+    display: flex;
+    color: #0671CE;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+  
+  .containercard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-gap: 10px; /* Increased gap between cards */
+    padding: 10px;
+    justify-items: center;
+  }
+  
+  .glass-card {
+    position: relative;
+    width: 250px;
+    height: 195px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(201, 201, 201, 0.2); /* Semi-transparent grey */
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.glass-card h2 {
+    color: #000000;
+    font-size: 14px;
+    font-family: "Lexend";
+    font-weight: 500;
+    text-align: center;
+}
+
+.glass-card img {
+    width: 80%;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+  
+  .glass-card .sva {
+    width: 90%;
+    height: auto;
+    margin-left: 0;
+  }
+ 
+/* --------------------------------------  Page 8  -------------------------------------------------- */
+
+.container9 {
+    width: 100%;
+    padding: 0px;
+    position: absolute;
+}
+
+.header2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.header2 h3 {
+    font-family: "Kanit";
+    font-weight: 500;
+    font-size: 12px;
+    color: #292929;
+    padding-right: 15px;
+}
+
+.logo2 {
+    width: 100px;
+}
+
+.image-section2 {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    padding: 10px;
+}
+
+.image-section2 img {
+    width: 100%;
+    display: block;
+}
+
+.right-image2 {
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+    width: 50%;
+    height: auto;
+    margin-top: 15%;
+    margin-left: 3%;
+}
+
+/* .right2 {
+    margin-left: 10%;
+} */
+
+.right-image2 img {
+    width: 30%;
+    height: auto;
+    position: absolute;
+}
+
+.content2 {
+    background: linear-gradient(to bottom, #46B8FF 0%, #15B4E4 100%);
+    padding: 10px;
+    display: flex;
+    margin-top: 12%;
+    width: 100%;
+    height: 30vh;
+}
+
+.left2 iframe {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border: 8px solid white !important;
+    position: absolute;
+    bottom: 20%;
+    left: 5%;
+}
+
+.social-icons2 {
+    display: flex;
+    gap: 10px;
+    margin-top: 4%;
+    margin-left: 33%;
+    margin-right: 0%;
+}
+
+.social-icons2 a {
+    display: inline-block;
+    /* Ensures the anchor doesn't mess with the size of images */
+    width: 10%;
+    /* Set a specific width for the anchor */
+    height: auto;
+    /* Allow the height to adjust based on the aspect ratio of the image */
+}
+
+.social-icons2 img {
+    width: 100%;
+    /* The image will fill the container, but the container itself has a fixed width */
+    height: auto;
+    /* Maintain aspect ratio of the image */
+    object-fit: contain;
+    /* Prevent image from stretching */
+}
+
+
+.contact-info2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 10px;
+    color: #FFFFFF;
+    flex-wrap: wrap;
+}
+
+.contact-info2 i {
+    font-size: 12px;
+    /* Adjust the icon size if needed */
+    margin-right: 0px;
+    /* Adds spacing between icon and text */
+}
+
+.contact-info2 i {
+    display: flex;
+    align-items: center;
+}
+
+.contact-info2 span {
+    display: flex;
+    align-items: center;
+}
+
+.right2 h2 {
+    text-align: center;
+    font-family: "Montserrat";
+    font-weight: bolder;
+    font-size: 12px;
+    color: #FFFFFF;
+    margin-top: 10px;
+}
+
+.right2 p {
+    text-align: center;
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 10px;
+    color: #FFFFFF;
+    margin-top: 10px;
+    /* padding: 0 10px; */
+}
+
+.sales-offices2 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.contact-info2 a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.contact-info2 a:hover {
+    text-decoration: none;
+}
